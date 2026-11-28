@@ -1,0 +1,77 @@
+{
+  "destinations": {
+    "reply": "Pour un séjour mêlant histoire et détente en bord de mer, je vous conseille la côte du Sahel : Sousse pour sa médina classée à l'UNESCO et ses plages, puis Monastir pour ses ribats, sa marina et son ambiance plus calme. Les deux villes sont proches, ce qui facilite les déplacements.",
+    "destinations": [
+      {
+        "city": "Sousse",
+        "country": "Tunisie",
+        "highlights": ["Médina de Sousse", "Ribat", "Port El Kantaoui"],
+        "recommended_days": 2
+      },
+      {
+        "city": "Monastir",
+        "country": "Tunisie",
+        "highlights": ["Ribat de Monastir", "Mausolée de Bourguiba", "Marina"],
+        "recommended_days": 2
+      }
+    ],
+    "estimated_budget": null,
+    "itinerary": []
+  },
+  "budget": {
+    "reply": "Pour 4 jours sur la côte sahélienne (Sousse et Monastir), prévoyez entre 450 et 800 TND par personne, hors vol. La différence vient surtout de la catégorie d'hôtel et du nombre de repas pris au restaurant.",
+    "destinations": [],
+    "estimated_budget": {
+      "min_amount": 450.0,
+      "max_amount": 800.0,
+      "currency": "TND",
+      "notes": "Par personne pour 4 jours : hébergement 3/4 étoiles, transports locaux et repas compris, hors vol."
+    },
+    "itinerary": []
+  },
+  "itinerary": {
+    "reply": "Voici un programme de 4 jours : deux jours à Sousse pour la culture et la plage, puis deux jours à Monastir pour les monuments et la détente. Il reste modulable selon votre rythme.",
+    "destinations": [],
+    "estimated_budget": null,
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrivée et médina de Sousse",
+        "activities": [
+          "Installation à l'hôtel",
+          "Visite de la médina de Sousse",
+          "Montée au Ribat et vue sur la ville",
+          "Dîner dans un restaurant de la médina"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Plage et Port El Kantaoui",
+        "activities": [
+          "Matinée détente à la plage",
+          "Déjeuner au Port El Kantaoui",
+          "Promenade sur le port en fin d'après-midi"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Transfert vers Monastir",
+        "activities": [
+          "Trajet Sousse – Monastir en train (métro du Sahel) ou en louage",
+          "Visite du Ribat de Monastir",
+          "Visite du Mausolée de Bourguiba",
+          "Dîner face à la marina"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Marina et départ",
+        "activities": [
+          "Promenade matinale à la marina",
+          "Dernières courses et déjeuner",
+          "Retour vers l'aéroport"
+        ]
+      }
+    ]
+  }
+}
