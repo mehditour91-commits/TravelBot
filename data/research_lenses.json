@@ -1,0 +1,497 @@
+[
+  {
+    "source_title": "Siyahat al-Shukr Catalogue 2026 — Fès, the city of knowledge",
+    "destination_ids": [
+      "fes-medina"
+    ],
+    "evidence_status": {
+      "fr": "Catalogue commercial B2B fourni par l’utilisateur; offres et prestataires non vérifiés",
+      "en": "B2B commercial catalogue supplied by the user; offers and providers not verified",
+      "ar": "دليل تجاري موجه للشركات قدمه المستخدم؛ لم يتم التحقق من العروض أو مقدمي الخدمات"
+    },
+    "planning_note": {
+      "fr": "Le format proposé associe histoire du savoir, métiers vivants et cuisine familiale; il inspire un rythme de visite attentif, avec rencontres et repas uniquement si leur disponibilité est confirmée.",
+      "en": "The proposed format connects histories of learning, living crafts, and family foodways; it inspires a slower visit, with encounters and meals only where availability is confirmed.",
+      "ar": "يربط الشكل المقترح تاريخ المعرفة والحرف الحية والمطبخ الأسري؛ ويمكن أن يلهم زيارة هادئة، مع لقاءات ووجبات عند التأكد من توفرها فقط."
+    },
+    "limitation": {
+      "fr": "Le catalogue présente une offre commerciale et des promesses de service; TravelBot ne vérifie ni réservation, ni guide, ni certification, ni prix, et ne garantit aucune prestation.",
+      "en": "The catalogue presents commercial offers and service claims; TravelBot verifies no booking, guide, certification, or price and guarantees no service.",
+      "ar": "يعرض الدليل عروضاً تجارية ووعود خدمات؛ ولا يتحقق TravelBot من الحجوزات أو المرشدين أو الشهادات أو الأسعار ولا يضمن أي خدمة."
+    }
+  },
+  {
+    "source_title": "Siyahat al-Shukr Catalogue 2026 — The healing waters of Fès",
+    "destination_ids": [
+      "moulay-yacoub",
+      "sidi-harazem"
+    ],
+    "evidence_status": {
+      "fr": "Référence commerciale fournie; accès, opérateurs et prestations non vérifiés",
+      "en": "Commercial reference supplied; access, operators, and services not verified",
+      "ar": "مرجع تجاري مقدم؛ لم يتم التحقق من الولوج أو المشغلين أو الخدمات"
+    },
+    "planning_note": {
+      "fr": "Le catalogue inspire une halte autour des eaux et du patrimoine thermal, intégrable à un séjour à Fès selon le rythme et les préférences des voyageurs.",
+      "en": "The catalogue inspires a stop focused on water and thermal heritage, which may be paired with a Fez stay according to travelers' pace and preferences.",
+      "ar": "يُلهم الدليل محطة حول المياه والتراث الحراري يمكن وصلها بإقامة في فاس وفق وتيرة المسافرين وتفضيلاتهم."
+    },
+    "limitation": {
+      "fr": "Ne pas interpréter le terme « healing » comme une allégation médicale. Confirmer directement les horaires, conditions d’accès, équipements et tarifs; aucune prestation n’est réservée par l’application.",
+      "en": "Do not interpret “healing” as a medical claim. Confirm hours, access conditions, facilities, and prices directly; the app makes no bookings.",
+      "ar": "لا ينبغي فهم وصف «الشفاء» كادعاء طبي. تحققوا مباشرة من المواعيد وشروط الولوج والتجهيزات والأسعار؛ فالتطبيق لا يحجز الخدمات."
+    }
+  },
+  {
+    "source_title": "Siyahat al-Shukr Catalogue 2026 — Ifrane, the book of signs",
+    "destination_ids": [
+      "ifrane-middle-atlas"
+    ],
+    "evidence_status": {
+      "fr": "Référence de conception commerciale fournie; activités annoncées non vérifiées",
+      "en": "Commercial design reference supplied; listed activities not verified",
+      "ar": "مرجع تصميم تجاري مقدم؛ لم يتم التحقق من الأنشطة المذكورة"
+    },
+    "planning_note": {
+      "fr": "Le catalogue suggère de relier forêts, lacs, terroir et contemplation; le planificateur peut proposer une sortie nature et un temps calme facultatif, selon saison, météo et accès confirmés.",
+      "en": "The catalogue suggests connecting forests, lakes, local products, and contemplation; the planner can propose a nature outing and optional quiet time, subject to confirmed season, weather, and access.",
+      "ar": "يقترح الدليل الربط بين الغابات والبحيرات والمنتجات المحلية والتأمل؛ ويمكن للمخطط اقتراح نزهة طبيعية ووقت هادئ اختياري وفق الموسم والطقس والولوج المؤكد."
+    },
+    "limitation": {
+      "fr": "Le catalogue n’atteste pas l’ouverture d’un site, l’observation du ciel, les autorisations, ni la disponibilité d’un guide; vérifier les conditions locales avant le départ.",
+      "en": "The catalogue does not verify site opening, stargazing conditions, permits, or guide availability; check local conditions before departure.",
+      "ar": "لا يثبت الدليل فتح المواقع أو ظروف رصد النجوم أو التصاريح أو توفر المرشد؛ تحققوا من الظروف المحلية قبل الانطلاق."
+    }
+  },
+  {
+    "source_title": "كتاب الظاهرة الحضرية بالمغرب",
+    "destination_ids": [
+      "fes-medina",
+      "meknes",
+      "marrakech-medina",
+      "tangier",
+      "tetouan",
+      "chefchaouen",
+      "rabat",
+      "sale"
+    ],
+    "evidence_status": {
+      "fr": "Ouvrage de recherche fourni par l’utilisateur",
+      "en": "Research book supplied by the user",
+      "ar": "كتاب بحثي قدمه المستخدم"
+    },
+    "planning_note": {
+      "fr": "Lire la ville à plusieurs échelles : tissu bâti, limites administratives et relations avec les périphéries ne se confondent pas.",
+      "en": "Read the city at several scales: the built-up area, administrative boundary, and links to its periphery are not interchangeable.",
+      "ar": "اقرؤوا المدينة على مستويات متعددة: فالمجال المبني والحدود الإدارية وصلات الضواحي ليست مفاهيم متطابقة."
+    },
+    "limitation": {
+      "fr": "Les définitions et seuils statistiques varient selon les contextes; aucune mesure urbaine locale n’est calculée par ce prototype.",
+      "en": "Statistical definitions and thresholds vary by context; this prototype does not calculate local urban indicators.",
+      "ar": "تختلف التعريفات والعتبات الإحصائية باختلاف السياق؛ ولا يحسب هذا النموذج مؤشرات حضرية محلية."
+    }
+  },
+  {
+    "source_title": "Reading Sacred Landscapes: Territorial Deities in the Kullu Valley and the Semiosphere of Tawhid in the Middle Atlas of Ifrane",
+    "destination_ids": [
+      "ifrane-middle-atlas"
+    ],
+    "evidence_status": {
+      "fr": "Article scientifique fourni; statut éditorial non vérifié",
+      "en": "Research article supplied; publication status not verified",
+      "ar": "مقال بحثي مقدم؛ لم يتم التحقق من حالة نشره"
+    },
+    "planning_note": {
+      "fr": "À Ifrane, proposer une observation attentive du paysage, puis une lecture contemplative facultative; distinguer les éléments observables de l’interprétation spirituelle.",
+      "en": "Around Ifrane, invite close observation of the landscape, with optional contemplation; distinguish observable features from spiritual interpretation.",
+      "ar": "في إفران، اقترحوا ملاحظة دقيقة للمشهد الطبيعي وتأملاً اختيارياً، مع التمييز بين العناصر المرصودة والتفسير الروحي."
+    },
+    "limitation": {
+      "fr": "L’article développe une grille comparative et une proposition d’expérience; elle ne constitue ni une mesure scientifique de la spiritualité ni un service local vérifié.",
+      "en": "The article develops a comparative framework and experience proposal; it is not a scientific measure of spirituality or a verified local service.",
+      "ar": "يقترح المقال إطاراً مقارناً وتجربة ممكنة؛ ولا يقدم قياساً علمياً للروحانية أو خدمة محلية مؤكدة."
+    }
+  },
+  {
+    "source_title": "Gamifying Living Craft Heritage: A Design-Based Experiential Tourism Model for Fez's Artisan Quarters",
+    "destination_ids": [
+      "fes-medina"
+    ],
+    "evidence_status": {
+      "fr": "Communication de recherche; modèle en développement, non validé empiriquement",
+      "en": "Research conference paper; model in development and not empirically validated",
+      "ar": "ورقة بحثية لمؤتمر؛ النموذج قيد التطوير ولم يخضع للتحقق الميداني"
+    },
+    "planning_note": {
+      "fr": "À Fès, privilégier la rencontre respectueuse avec les métiers et les artisans, et expliquer les techniques documentées plutôt que réduire la médina à une visite-spectacle.",
+      "en": "In Fez, prioritize respectful engagement with craftspeople and documented techniques instead of reducing the medina to a spectator tour.",
+      "ar": "في فاس، أعطوا الأولوية للتواصل باحترام مع الحرفيين وشرح التقنيات الموثقة بدلاً من اختزال المدينة العتيقة في مشاهدة استعراضية."
+    },
+    "limitation": {
+      "fr": "Le prototype Kounouz Fès et ses mécanismes ludiques sont des pistes de conception; le document précise que leur validation auprès des artisans et visiteurs reste à mener.",
+      "en": "The Kounouz Fès prototype and game mechanics are design proposals; the paper says validation with artisans and visitors remains future work.",
+      "ar": "نموذج كنوز فاس وآلياته التفاعلية مقترحات تصميمية؛ ويشير البحث إلى أن التحقق منها مع الحرفيين والزوار ما زال عملاً مستقبلياً."
+    }
+  },
+  {
+    "source_title": "Living Food Heritage in the Medina of Fès: Seven Geo-Spiritual Gastronomy Nodes for the Digital Documentation of Traditional Food Knowledge",
+    "destination_ids": [
+      "fes-medina"
+    ],
+    "evidence_status": {
+      "fr": "Chapitre de recherche conceptuel fourni, préparé pour un ouvrage",
+      "en": "Conceptual research chapter supplied, prepared for an edited volume",
+      "ar": "فصل بحثي مفاهيمي مقدم للنشر ضمن كتاب جماعي"
+    },
+    "planning_note": {
+      "fr": "Pour une découverte culinaire à Fès, relier les plats à leur saison, leur provenance, aux gestes de préparation et aux personnes qui transmettent ces savoirs.",
+      "en": "For food experiences in Fez, connect dishes with seasonality, provenance, preparation practices, and the people who transmit this knowledge.",
+      "ar": "في التجارب الغذائية بفاس، اربطوا الأطباق بموسمها ومصدر مكوناتها وطرق إعدادها والأشخاص الذين ينقلون هذه المعارف."
+    },
+    "limitation": {
+      "fr": "Le chapitre est exploratoire et conceptuel; il ne certifie ni restaurants, ni ingrédients, ni horaires, ni disponibilité d’expériences.",
+      "en": "The chapter is exploratory and conceptual; it certifies no restaurants, ingredients, opening hours, or available experiences.",
+      "ar": "الفصل استكشافي ومفاهيمي؛ ولا يصادق على مطاعم أو مكونات أو مواعيد أو تجارب متاحة."
+    }
+  },
+  {
+    "source_title": "تثمين الموروث الثقافي وتعزيز الجاذبية السياحية بشفشاون: قراءة في العلاقة بين الهوية البصرية والذاكرة الجماعية من خلال دراسة حالات",
+    "destination_ids": [
+      "chefchaouen"
+    ],
+    "evidence_status": {
+      "fr": "Étude de cas fournie; résultats à interpréter selon les limites d’échantillonnage exposées",
+      "en": "Case study supplied; interpret findings within the sampling limits stated in the paper",
+      "ar": "دراسة حالة مقدمة؛ ينبغي تفسير نتائجها ضمن حدود العينة الواردة في البحث"
+    },
+    "planning_note": {
+      "fr": "À Chefchaouen, dépasser l’image de la ville bleue en présentant aussi les mémoires historiques et les liens avec les territoires montagneux et ruraux voisins.",
+      "en": "In Chefchaouen, look beyond the blue-city image by presenting historical memory and connections with neighboring mountain and rural areas.",
+      "ar": "في شفشاون، تجاوزوا صورة المدينة الزرقاء وحدها عبر إبراز الذاكرة التاريخية وصلات المدينة بالمجالات الجبلية والقروية المجاورة."
+    },
+    "limitation": {
+      "fr": "L’étude signale notamment un échantillon limité et une lecture exploratoire des avis; les résultats ne prédisent pas les retombées d’un itinéraire individuel.",
+      "en": "The study notes a limited sample and exploratory review analysis; its findings do not predict the impact of an individual itinerary.",
+      "ar": "تشير الدراسة إلى محدودية العينة وطابع تحليل التقييمات الاستكشافي؛ ولا تتنبأ نتائجها بأثر مسار فردي."
+    }
+  },
+  {
+    "source_title": "Ruins, battle, flood: dark tourism and risk geography in the Loukkos valley",
+    "destination_ids": [
+      "lixus"
+    ],
+    "evidence_status": {
+      "fr": "Manuscrit de recherche fourni; étude de cas à l’échelle d’une vallée",
+      "en": "Research manuscript supplied; a single-valley case study",
+      "ar": "مخطوط بحثي مقدم؛ دراسة حالة لوادٍ واحد"
+    },
+    "planning_note": {
+      "fr": "Interpréter Lixus dans son paysage de vallée et de relation à l’eau, en reliant patrimoine, histoire et géographie des risques sans mettre en scène la catastrophe.",
+      "en": "Interpret Lixus within its valley and relationship to water, connecting heritage, history, and risk geography without staging disaster for spectacle.",
+      "ar": "فسروا موقع ليكسوس ضمن مشهد الوادي وعلاقته بالماء، واربطوا التراث والتاريخ وجغرافيا المخاطر دون تحويل الكوارث إلى مشهد استعراضي."
+    },
+    "limitation": {
+      "fr": "Le manuscrit étudie une vallée et ne fournit pas de prévision actuelle. Vérifier les alertes et conditions officielles avant tout déplacement près de l’eau.",
+      "en": "The manuscript studies one valley and is not a current forecast. Check official alerts and conditions before travel near waterways.",
+      "ar": "يدرس المخطوط وادياً واحداً ولا يقدم توقعاً آنياً؛ تحققوا من التنبيهات والظروف الرسمية قبل التنقل قرب المجاري المائية."
+    }
+  },
+  {
+    "source_title": "From Conquest to Heritage: Dark Tourism and the Divergent Afterlives of Saadian-Portuguese Conflict on Morocco's Coastal Frontier",
+    "destination_ids": [
+      "agadir-anti-atlas"
+    ],
+    "evidence_status": {
+      "fr": "Article de recherche fourni; comparaison raisonnée de trois sites",
+      "en": "Research article supplied; a purposive comparison of three sites",
+      "ar": "مقال بحثي مقدم؛ مقارنة قصدية لثلاثة مواقع"
+    },
+    "planning_note": {
+      "fr": "Pour le patrimoine côtier d’Agadir, replacer les fortifications et conflits dans leur contexte historique et mémoriel, avec une interprétation sobre et respectueuse.",
+      "en": "For Agadir's coastal heritage, place fortifications and conflict within their historical and memorial context, using restrained, respectful interpretation.",
+      "ar": "في التراث الساحلي لأكادير، ضعوا التحصينات والصراعات ضمن سياقها التاريخي والذاكري، مع تفسير متزن ومحترم."
+    },
+    "limitation": {
+      "fr": "La comparaison porte sur Mazagan, Ksar Es-Seghir et Agadir Oufella; elle ne démontre pas un itinéraire continu ni l’état actuel des accès.",
+      "en": "The comparison concerns Mazagan, Ksar Es-Seghir, and Agadir Oufella; it does not establish a continuous route or current site access.",
+      "ar": "تتناول المقارنة مازاغان والقصر الصغير وأكادير أوفلا؛ ولا تثبت وجود مسار متصل أو حالة الولوج الحالية."
+    }
+  },
+  {
+    "source_title": "From Pilot to Policy: Institutionalizing Destination Governance in Sustainable Mountain Tourism Evidence from the Tourisme Durable Suisse-Maroc Programme",
+    "destination_ids": [],
+    "evidence_status": {
+      "fr": "Manuscrit anonymisé fourni pour relecture; étude du programme dans le Haut Atlas central",
+      "en": "Anonymized manuscript supplied for review; case study of the central High Atlas programme",
+      "ar": "مخطوط مجهّل مقدم للمراجعة؛ دراسة برنامج في الأطلس الكبير الأوسط"
+    },
+    "planning_note": {
+      "fr": "Cadre pertinent pour de futures destinations de montagne : planifier par unités territoriales, suivre les flux et associer les acteurs locaux.",
+      "en": "A useful framework for future mountain destinations: plan by territorial units, monitor visitor flows, and involve local stakeholders.",
+      "ar": "إطار مفيد لوجهات جبلية مستقبلية: التخطيط حسب الوحدات المجالية ورصد التدفقات وإشراك الفاعلين المحليين."
+    },
+    "limitation": {
+      "fr": "Le cas porte sur le programme TDSM dans le Haut Atlas central et indique que plusieurs impacts restent non vérifiés; aucune destination correspondante n’est encore dans la base actuelle.",
+      "en": "The case concerns the TDSM programme in the central High Atlas and says several impacts remain unverified; the current destination database has no matching destination.",
+      "ar": "تتناول الحالة برنامج السياحة المستدامة السويسرية المغربية في الأطلس الكبير الأوسط، وتشير إلى أن آثاراً عدة لم يتم التحقق منها؛ ولا تضم قاعدة الوجهات الحالية وجهة مطابقة."
+    }
+  },
+  {
+    "source_title": "Wellness in the Wind: Kinetic Wellness and Nautical Sport Tourism in Dakhla, Morocco",
+    "destination_ids": [],
+    "evidence_status": {
+      "fr": "Chapitre de recherche fourni; la destination de Dakhla n’est pas encore dans le catalogue",
+      "en": "Research chapter supplied; Dakhla is not yet in the destination catalogue",
+      "ar": "فصل بحثي مقدم؛ وجهة الداخلة غير مدرجة بعد في دليل الوجهات"
+    },
+    "planning_note": {
+      "fr": "Le chapitre propose de penser le bien-être comme pratique active liée au vent et à l’eau, complétée par des expériences paysagères et contemplatives.",
+      "en": "The chapter frames wellbeing as active practice with wind and water, complemented by landscape-based and contemplative experiences.",
+      "ar": "يقترح الفصل فهم العافية كتجربة نشطة مرتبطة بالرياح والماء، تكملها تجارب طبيعية وتأملية."
+    },
+    "limitation": {
+      "fr": "Cette proposition conceptuelle ne vérifie ni les opérateurs, ni la sécurité, ni la disponibilité des activités de Dakhla; aucune étape Dakhla n’est générée actuellement.",
+      "en": "This conceptual proposal verifies no Dakhla operators, safety conditions, or activity availability; the planner currently generates no Dakhla stop.",
+      "ar": "هذا الطرح المفاهيمي لا يتحقق من المشغلين أو السلامة أو توفر أنشطة الداخلة؛ ولا ينشئ المخطط حالياً محطة في الداخلة."
+    }
+  },
+  {
+    "source_title": "Ceuta et Melilla, espace-frontière sous tension",
+    "destination_ids": [],
+    "evidence_status": {
+      "fr": "Le DOCX fourni ne contient pas de texte extractible",
+      "en": "The supplied DOCX contains no extractable text",
+      "ar": "ملف DOCX المقدم لا يحتوي على نص قابل للاستخراج"
+    },
+    "planning_note": {
+      "fr": "Aucun contenu de cet article n’est utilisé dans les recommandations actuelles.",
+      "en": "No content from this article is used in current recommendations.",
+      "ar": "لا يُستخدم محتوى هذا المقال في التوصيات الحالية."
+    },
+    "limitation": {
+      "fr": "Un export textuel ou PDF sera nécessaire avant toute intégration de ses analyses.",
+      "en": "A text-export or PDF copy is needed before its analysis can be incorporated.",
+      "ar": "يلزم توفير نسخة نصية أو PDF قبل إدماج تحليلاته."
+    }
+  },
+  {
+    "source_title": "Fiche produit géotouristique — volcanisme du Moyen Atlas (Azrou–Ifrane)",
+    "destination_ids": [
+      "ifrane-middle-atlas"
+    ],
+    "evidence_status": {
+      "fr": "Fiche de conception fournie; géosites illustratifs à valider par un spécialiste",
+      "en": "Product-design sheet supplied; illustrative geosites require specialist validation",
+      "ar": "بطاقة تصميم لمنتج سياحي مقدمة؛ المواقع الجيولوجية المقترحة تحتاج إلى تحقق متخصص"
+    },
+    "planning_note": {
+      "fr": "Pour une sortie depuis Ifrane ou Azrou, envisager une lecture du volcanisme et des formes du relief (par exemple dans le secteur Jbel Hebri–Michlifen), suivie d’un temps contemplatif facultatif. Adapter le parcours aux accès, à la météo et au niveau du groupe.",
+      "en": "For an outing from Ifrane or Azrou, consider interpreting volcanic landforms (for example in the Jbel Hebri–Michlifen area), followed by optional quiet reflection. Adapt the route to access, weather, and group ability.",
+      "ar": "في رحلة انطلاقاً من إفران أو أزرو، يمكن التفكير في قراءة الأشكال البركانية (مثلاً في نطاق جبل هبري ومشليفن)، ثم إتاحة وقت اختياري للتأمل. يُكيّف المسار وفق الولوج والطقس وقدرات المجموعة."
+    },
+    "limitation": {
+      "fr": "La fiche recommande de faire valider les caractéristiques géologiques, les accès et les conditions de sécurité avant publication. Elle ne certifie ni sentier officiel ni statut de géoparc; ne prélever aucune roche.",
+      "en": "The sheet calls for geological, access, and safety validation before publication. It certifies neither an official trail nor geopark status; do not collect rocks.",
+      "ar": "توصي البطاقة بالتحقق من الخصائص الجيولوجية والولوج والسلامة قبل النشر. ولا تثبت وجود مسار رسمي أو اعتماد جيوبارك؛ ويُمنع جمع الصخور."
+    }
+  },
+  {
+    "source_title": "Vulnérabilité et gestion des risques en tourisme — approche géographique du Maroc",
+    "destination_ids": [
+      "ifrane-middle-atlas",
+      "ourika",
+      "imlil-toubkal",
+      "al-hoceima",
+      "lixus",
+      "merzouga-erg-chebbi",
+      "ouarzazate-ait-ben-haddou",
+      "dades-todra",
+      "agadir-anti-atlas"
+    ],
+    "evidence_status": {
+      "fr": "Manuel pédagogique universitaire fourni (2026–2027); cadre méthodologique, pas service d’alerte",
+      "en": "University teaching manual supplied (2026–2027); a methodological framework, not an alert service",
+      "ar": "دليل جامعي تعليمي مقدم (2026–2027)؛ إطار منهجي وليس خدمة إنذار"
+    },
+    "planning_note": {
+      "fr": "Avant de retenir une étape de montagne, de vallée, de littoral ou de désert, examiner séparément l’aléa, l’exposition, la vulnérabilité et les capacités du groupe; prévoir une solution de repli et vérifier les conditions locales.",
+      "en": "Before choosing a mountain, valley, coastal, or desert stop, consider the hazard, exposure, vulnerability, and group capacity separately; plan an alternative and check local conditions.",
+      "ar": "قبل اختيار محطة جبلية أو وادٍ أو ساحل أو صحراء، افحصوا الخطر والتعرض والهشاشة وقدرات المجموعة كلٌّ على حدة؛ وضعوا بديلاً وتحققوا من الظروف المحلية."
+    },
+    "limitation": {
+      "fr": "Le manuel ne fournit pas de prévisions ni d’état des routes en temps réel. Consulter les autorités et opérateurs compétents avant le départ; cette note ne constitue pas un avis de sécurité actuel.",
+      "en": "The manual provides no live forecast or road status. Consult relevant authorities and operators before departure; this note is not current safety advice.",
+      "ar": "لا يقدم الدليل توقعات أو حالة طرق آنية. راجعوا الجهات والمشغلين المختصين قبل الانطلاق؛ وهذه الملاحظة ليست إرشاداً أمنياً آنياً."
+    }
+  },
+  {
+    "source_title": "Siyahat al-Shukr — principes proposés de vérification halal et Muslim-friendly",
+    "destination_ids": [
+      "fes-medina"
+    ],
+    "evidence_status": {
+      "fr": "Critères annoncés dans une brochure commerciale fournie; audits de partenaires non vérifiés indépendamment",
+      "en": "Criteria stated in a supplied commercial brochure; partner audits not independently verified",
+      "ar": "معايير مذكورة في دليل تجاري مقدم؛ لم يتم التحقق المستقل من تدقيق الشركاء"
+    },
+    "planning_note": {
+      "fr": "La brochure peut servir de grille de questions: traçabilité des aliments, politique alcool, rythme des prières, intimité et qualification des guides. Confirmer chaque besoin auprès du prestataire concerné.",
+      "en": "The brochure can inform a checklist: food traceability, alcohol policy, prayer-time rhythm, privacy, and guide credentials. Confirm each requirement with the provider concerned.",
+      "ar": "يمكن الاستفادة من الدليل لإعداد قائمة أسئلة حول مصدر الطعام وسياسة الكحول وأوقات الصلاة والخصوصية واعتماد المرشدين. تحققوا من كل مطلب مباشرة مع مقدم الخدمة."
+    },
+    "limitation": {
+      "fr": "Le seuil d’audit et la réévaluation annuelle décrits sont des engagements de la brochure, non des preuves accessibles dans l’application. TravelBot n’accorde ni certification ni garantie de conformité.",
+      "en": "The audit threshold and annual review described are brochure claims, not evidence available in the app. TravelBot issues no certification or compliance guarantee.",
+      "ar": "إن عتبة التدقيق والمراجعة السنوية المذكورتين التزامات معلنة في الدليل وليستا أدلة متاحة في التطبيق. لا يمنح TravelBot شهادة أو ضمان امتثال."
+    }
+  },
+  {
+    "source_title": "تثمين التراث المحلي في تنشيط السياحة بشفشاون: من صورة المدينة الزرقاء إلى طبقات الذاكرة",
+    "destination_ids": [
+      "chefchaouen"
+    ],
+    "evidence_status": {
+      "fr": "Manuscrit d’étude fourni; statut éditorial et données à vérifier avant citation publique",
+      "en": "Study manuscript supplied; editorial status and data should be checked before public citation",
+      "ar": "مخطوط دراسة مقدم؛ ينبغي التحقق من حالته التحريرية وبياناته قبل الاستشهاد العلني"
+    },
+    "planning_note": {
+      "fr": "Élargir la visite au-delà de l’identité visuelle bleue en contextualisant les mémoires historiques de la ville et ses liens avec les espaces ruraux et montagneux du Rif.",
+      "en": "Broaden the visit beyond the blue-city image by contextualizing the town’s historical memories and its links with the Rif’s rural and mountain areas.",
+      "ar": "وسّعوا الزيارة إلى ما وراء صورة المدينة الزرقاء عبر وضع ذاكرة المدينة التاريخية وصلاتها بالمجالات الريفية والجبلية للريف في سياقها."
+    },
+    "limitation": {
+      "fr": "Les statistiques de séjour et les interprétations historiques du manuscrit doivent être recoupées avec des sources publiées et locales. Ne pas promettre qu’un circuit produira à lui seul des retombées économiques mesurables.",
+      "en": "Stay statistics and historical interpretations in the manuscript should be cross-checked with published and local sources. Do not promise that a route alone will produce measurable economic benefits.",
+      "ar": "ينبغي مقارنة إحصاءات الإقامة والتفسيرات التاريخية الواردة في المخطوط بمصادر منشورة ومحلية. لا تعدوا بأن مساراً وحده سيحقق منافع اقتصادية قابلة للقياس."
+    }
+  },
+  {
+    "source_title": "Ateliers de formation à la lecture du paysage du Géoparc M’Goun (2023)",
+    "destination_ids": [
+      "mgoun-geopark"
+    ],
+    "evidence_status": {
+      "fr": "Guide de formation publié en 2023, fourni par l’utilisateur; le statut de Géoparc mondial UNESCO est confirmé par la liste officielle, mais les conditions de visite restent à vérifier",
+      "en": "2023 training guide supplied by the user; UNESCO Global Geopark status is confirmed by the official list, while visitor conditions still require checking",
+      "ar": "دليل تكويني منشور سنة 2023 قدمه المستخدم؛ تؤكد القائمة الرسمية صفة جيوبارك عالمي لليونسكو، مع ضرورة التحقق من ظروف الزيارة"
+    },
+    "planning_note": {
+      "fr": "Construire une sortie d’interprétation autour d’un géosite accessible confirmé: observer relief, roches et empreintes avec un guide compétent, puis ouvrir un temps de contemplation facultatif. Le guide décrit notamment Imi-n-Ifri–Aït Bou Oulli, Tizi-n-Tighist, Taghia et Mastfrane.",
+      "en": "Build an interpretation outing around a confirmed accessible geosite: observe landforms, rocks, and footprints with a qualified guide, then offer optional quiet reflection. The guide discusses Imi-n-Ifri–Aït Bou Oulli, Tizi-n-Tighist, Taghia, and Mastfrane.",
+      "ar": "صمموا جولة تفسيرية حول موقع يمكن التأكد من الولوج إليه: لاحظوا التضاريس والصخور والآثار مع مرشد مؤهل، ثم أتيحوا وقتاً اختيارياً للتأمل. يتناول الدليل إيمي نفري–آيت بوولي وتيزي ن تيغست وتاغيا وماستفران."
+    },
+    "limitation": {
+      "fr": "Les six ateliers du guide sont des supports de formation et ne garantissent ni sentier touristique balisé, ni accès, ni guide disponible aujourd’hui. Vérifier autorisations, sécurité, météo et état des routes; ne pas toucher ou prélever les fossiles.",
+      "en": "The guide’s six workshops are training materials, not a guarantee of marked visitor trails, access, or guide availability today. Check permissions, safety, weather, and roads; do not touch or collect fossils.",
+      "ar": "الورشات الست في الدليل مواد تكوينية ولا تضمن وجود مسارات سياحية محددة أو الولوج أو توفر مرشد حالياً. تحققوا من التراخيص والسلامة والطقس والطرق؛ ولا تلمسوا الأحافير أو تجمعوها."
+    }
+  },
+  {
+    "source_title": "Fès — patrimoine mémoriel, inscriptions de résistance et fortifications (manuscrits fournis)",
+    "destination_ids": [
+      "fes-medina"
+    ],
+    "evidence_status": {
+      "fr": "Deux manuscrits de recherche fournis; statut éditorial et médiation locale non vérifiés",
+      "en": "Two research manuscripts supplied; editorial status and local interpretation arrangements not verified",
+      "ar": "مخطوطان بحثيان مقدمان؛ لم يتم التحقق من الحالة التحريرية أو ترتيبات التفسير المحلي"
+    },
+    "planning_note": {
+      "fr": "Une piste de visite culturelle peut contextualiser les forts saadiens et les traces de mémoire de la résistance, avec un guide compétent et une approche respectueuse. La médiation doit distinguer histoire documentée, inscription visible et interprétation.",
+      "en": "A cultural visit could contextualize the Saadian forts and material traces of resistance memory with a qualified guide and a respectful approach. Interpretation should distinguish documented history, visible inscriptions, and analysis.",
+      "ar": "يمكن لجولة ثقافية أن تضع الحصون السعدية وآثار ذاكرة المقاومة في سياقها، بإرشاد مؤهل وبطريقة محترمة. وينبغي التمييز بين التاريخ الموثق والنقش المشاهد والتفسير."
+    },
+    "limitation": {
+      "fr": "Les documents sont des manuscrits de travail; ne pas en déduire un circuit public autorisé, l’accès actuel aux sites ou une médiation officiellement validée. Recouper les faits et éviter toute mise en spectacle de la violence.",
+      "en": "The documents are working manuscripts; they do not establish an authorized public route, current site access, or officially approved interpretation. Cross-check claims and avoid sensationalizing violence.",
+      "ar": "الوثائق مخطوطات عمل؛ ولا تثبت وجود مسار عام مرخص أو الولوج الحالي للمواقع أو اعتماد التفسير رسمياً. تحققوا من الوقائع وتجنبوا تحويل العنف إلى مشهد استعراضي."
+    }
+  },
+  {
+    "source_title": "Fès — notes de terrain sur Attarine, Rcif et Seffarine (documents de travail fournis)",
+    "destination_ids": [
+      "fes-medina"
+    ],
+    "evidence_status": {
+      "fr": "Notes et chapitres de recherche en cours; observations de terrain à valider avec artisans et cuisiniers",
+      "en": "Working research notes and chapters; field observations should be validated with craftspeople and cooks",
+      "ar": "ملاحظات وفصول بحثية قيد الإعداد؛ ينبغي التحقق من الملاحظات الميدانية مع الحرفيين والطهاة"
+    },
+    "planning_note": {
+      "fr": "Enrichir une visite gastronomique en reliant les marchés et épices d’Attarine, les pratiques alimentaires et le couscous du vendredi autour de Rcif, et les ustensiles de cuisine fabriqués à Seffarine. Proposer ces thèmes comme interprétation, sans supposer la disponibilité d’un atelier.",
+      "en": "Enrich a food-focused visit by connecting Attarine’s spice trade, food practices and Friday couscous around Rcif, and cooking vessels made at Seffarine. Present these as interpretation themes, without assuming a workshop is available.",
+      "ar": "أثروا الزيارة الغذائية بربط تجارة التوابل في العطارين وممارسات الطعام وكسكس الجمعة في نطاق الرصيف وأواني الطبخ المصنوعة في الصفارين. اعرضوا هذه المحاور للتفسير دون افتراض توفر ورشة."
+    },
+    "limitation": {
+      "fr": "Les fichiers contiennent des analyses de travail, pas un inventaire public ni des horaires vérifiés. Valider les pratiques et formulations avec les détenteurs de savoirs; ne pas présenter des interprétations symboliques ou scientifiques comme établies sans source adaptée.",
+      "en": "The files contain working analyses, not a public inventory or verified opening hours. Validate practices and wording with knowledge holders; do not present symbolic or scientific interpretations as established without appropriate evidence.",
+      "ar": "تتضمن الملفات تحليلات عمل وليست جرداً عاماً أو مواعيد مؤكدة. تحققوا من الممارسات والصياغات مع حاملي المعرفة؛ ولا تعرضوا التفسيرات الرمزية أو العلمية كحقائق ثابتة دون دليل مناسب."
+    }
+  },
+  {
+    "source_title": "Visit Morocco — Dakhla et sa lagune (description touristique officielle)",
+    "destination_ids": [
+      "dakhla-lagoon"
+    ],
+    "evidence_status": {
+      "fr": "Source touristique officielle marocaine consultée pour la lagune et les activités nautiques; disponibilité des services non vérifiée.",
+      "en": "Official Moroccan tourism source consulted for the lagoon and water activities; service availability not verified.",
+      "ar": "مصدر سياحي مغربي رسمي تمت مراجعته بشأن البحيرة والأنشطة المائية؛ لم يتم التحقق من توفر الخدمات."
+    },
+    "planning_note": {
+      "fr": "La source décrit la lagune, les plages et les sports de glisse; proposer l’observation du littoral ou une activité nautique seulement après vérification météo, accès, niveau requis et prestataire.",
+      "en": "The source describes the lagoon, beaches, and board sports; suggest coastal observation or water sports only after checking weather, access, skill level, and provider.",
+      "ar": "يصف المصدر البحيرة والشواطئ ورياضات الانزلاق؛ اقترحوا مراقبة الساحل أو الرياضات المائية بعد التحقق من الطقس والولوج والمستوى المطلوب ومقدم الخدمة."
+    },
+    "limitation": {
+      "fr": "Les pages touristiques ne certifient pas la sécurité ni la disponibilité d’un opérateur. Le statut du Sahara occidental relève d’un différend international; l’ONU continue d’inscrire le territoire sur sa liste des territoires non autonomes. L’appellation régionale reprend ici la source administrative marocaine.",
+      "en": "Tourism pages do not certify operator safety or availability. Western Sahara’s status is internationally disputed; the UN continues to list the territory as a Non-Self-Governing Territory. The regional label here follows the Moroccan administrative source.",
+      "ar": "لا تثبت الصفحات السياحية سلامة المشغلين أو توفرهم. وضع الصحراء الغربية محل خلاف دولي؛ ولا تزال الأمم المتحدة تدرج الإقليم ضمن قائمة الأقاليم غير المتمتعة بالحكم الذاتي. ويعتمد اسم الجهة هنا التسمية الإدارية المغربية."
+    }
+  },
+  {
+    "source_title": "De la promesse à la capacité : l’Oriental marocain, un territoire en transition entre grands projets et capacité d’exécution",
+    "destination_ids": [
+      "oujda"
+    ],
+    "evidence_status": {
+      "fr": "Article de recherche fourni, présenté comme version de travail; statut éditorial et données opérationnelles non vérifiés.",
+      "en": "Research article supplied as a working version; publication status and operational data not verified.",
+      "ar": "مقال بحثي مقدم في نسخة عمل؛ لم يتم التحقق من حالة النشر أو البيانات التشغيلية."
+    },
+    "planning_note": {
+      "fr": "Utiliser l’Oriental comme cadre territorial : distinguer projets annoncés, capacités réellement opérationnelles et patrimoines à documenter. Les sites éloignés (Figuig, Tafoughalt, Tindrara) doivent faire l’objet d’étapes dédiées, sans les présenter comme une excursion courte depuis Oujda.",
+      "en": "Use the Oriental as a territorial frame: distinguish announced projects, operating capacity, and heritage requiring documentation. Distant sites (Figuig, Tafoughalt, Tindrara) need dedicated stops and should not be presented as short trips from Oujda.",
+      "ar": "اعتمدوا جهة الشرق إطاراً مجالياً يميز بين المشاريع المعلنة والقدرات التشغيلية والتراث الذي يحتاج إلى توثيق. وتحتاج المواقع البعيدة (فجيج وتافوغالت وتندراة) إلى محطات مستقلة، ولا ينبغي عرضها كرحلات قصيرة من وجدة."
+    },
+    "limitation": {
+      "fr": "Les projets, chiffres et propositions de circuits du manuscrit doivent être recoupés auprès des sources institutionnelles et locales avant publication ou calcul d’itinéraire.",
+      "en": "Projects, figures, and proposed routes in the manuscript must be cross-checked with institutional and local sources before publication or route calculation.",
+      "ar": "ينبغي التحقق من المشاريع والأرقام والمسارات المقترحة في المخطوط بالرجوع إلى مصادر مؤسساتية ومحلية قبل النشر أو حساب المسار."
+    }
+  },
+  {
+    "source_title": "Geodynamics of cross-border tourism and territorial shifts in northern Morocco (manuscrit fourni)",
+    "destination_ids": [
+      "tangier",
+      "tetouan",
+      "al-hoceima"
+    ],
+    "evidence_status": {
+      "fr": "Manuscrit de recherche fourni; interprétation comparative et statut éditorial non vérifiés.",
+      "en": "Research manuscript supplied; comparative interpretation and publication status not verified.",
+      "ar": "مخطوط بحثي مقدم؛ لم يتم التحقق من التحليل المقارن أو حالة النشر."
+    },
+    "planning_note": {
+      "fr": "Inviter à lire les littoraux et villes du Nord comme des espaces reliés, en contextualisant les circulations, les héritages et les changements territoriaux; privilégier les étapes confirmées à M’diq-Fnideq ou Nador lorsqu’elles seront documentées dans la base.",
+      "en": "Frame northern cities and coasts as connected spaces, contextualizing movement, heritage, and territorial change; use confirmed stops in M’diq-Fnideq or Nador once documented in the database.",
+      "ar": "اقرؤوا مدن وسواحل الشمال كفضاءات مترابطة مع وضع التنقلات والتراث والتحولات المجالية في سياقها؛ واعتمدوا محطات مؤكدة في المضيق-الفنيدق أو الناظور عند توثيقها في القاعدة."
+    },
+    "limitation": {
+      "fr": "Le manuscrit ne vérifie pas les règles frontalières, horaires, accès, risques ni opérateurs actuels. Ne pas transformer ses analyses en conseils de franchissement ou en promesse de service.",
+      "en": "The manuscript does not verify current border rules, hours, access, risks, or operators. Do not turn its analysis into crossing advice or a service promise.",
+      "ar": "لا يتحقق المخطوط من القواعد الحدودية الحالية أو المواعيد أو الولوج أو المخاطر أو المشغلين. لا تحولوا تحليلاته إلى نصائح للعبور أو وعود بالخدمة."
+    }
+  }
+]

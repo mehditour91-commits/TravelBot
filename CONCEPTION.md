@@ -1,135 +1,85 @@
-# TravelBot : conception
+# TravelBot Maroc — conception
 
-Chatbot de planification de voyage sur la côte du Sahel (Tunisie). Le client choisit l'une des trois questions proposées, le serveur interroge OpenAI et renvoie une réponse structurée que la page affiche en cartes.
+Assistant de planification touristique marocaine avec un serveur FastAPI, une interface HTML/JavaScript et un moteur de connaissance local. Le mode mock construit ses recommandations, itinéraires et estimations MAD à partir de la base territoriale, sans appel OpenAI.
 
-**Destinations :** Sousse et Monastir
-**Pile technique :** Python, FastAPI, OpenAI (Structured Outputs), HTML et JavaScript
-
-## 1. Principe
-
-Le client ne saisit aucun texte. Il clique sur une question, et le chatbot répond uniquement à celle-ci. Chaque réponse remplit une seule section de la page.
-
-| Question | Section remplie |
-|---|---|
-| Quelles destinations me conseillez-vous ? | Destinations suggérées |
-| Quel budget dois-je prévoir ? | Budget estimé |
-| Pouvez-vous me proposer un itinéraire ? | Itinéraire |
-
-## 2. Architecture
+## Architecture
 
 ```mermaid
 flowchart LR
-    N["Navigateur<br/>travel.html + travel.js"] -->|POST /api/chat| S["Serveur FastAPI<br/>app.py"]
-    S -->|prompt + schéma| O["OpenAI<br/>responses.parse"]
-    O -->|JSON structuré| C{"Contrôle<br/>is_valid()"}
-    C -->|valide| S
-    C -->|échec ou hors sujet| J["Secours<br/>reponses_chatbot.json"]
-    J --> S
-    S -->|JSON| N
+    HOME["landing.html + landing.css + landing.js"] -->|/planner| UI["travel.html + travel.js"]
+    UI -->|POST /api/plan| API["FastAPI app.py"]
+    API --> KE["knowledge_engine.py"]
+    KE --> DATA["data/morocco_destinations.json"]
+    API --> SKILLS["skills_prompts.py"]
+    API -->|si configuré| AI["OpenAI Responses API"]
+    API -->|mode mock ou secours| KE
+    API --> UI
 ```
 
-Un seul service Python suffit : FastAPI sert à la fois la page, le script et l'API. Il n'y a ni base de données ni état conservé côté serveur.
+FastAPI sert la page et son API. La base est un fichier JSON local; il n'y a ni base SQL ni état utilisateur persistant. Les coordonnées sont incluses pour préparer la future carte, sans dépendance cartographique à ce stade.
 
-## 3. Parcours d'un clic
-
-```mermaid
-sequenceDiagram
-    participant N as Navigateur (travel.js)
-    participant S as Serveur (app.py)
-    participant O as OpenAI
-    N->>S: GET /api/questions
-    S-->>N: les 3 questions
-    N->>S: POST /api/chat {"question_id": "budget"}
-    S->>S: construit le prompt de la question
-    S->>O: responses.parse(TravelBotResponse)
-    O-->>S: JSON structuré
-    S->>S: is_valid() : Sousse et Monastir uniquement
-    alt réponse valide
-        S-->>N: réponse d'OpenAI
-    else erreur ou hors sujet
-        S-->>N: réponse de reponses_chatbot.json
-    end
-    N->>N: affiche le message et remplit la section
-```
-
-## 4. API
+## Routes
 
 | Route | Rôle |
 |---|---|
-| `GET /` | Renvoie `travel.html` |
-| `GET /travel.js` | Renvoie le script de la page |
-| `GET /api/questions` | Liste des 3 questions (`id` et `label`) |
-| `POST /api/chat` | Reçoit `{"question_id": "..."}`, renvoie un `TravelBotResponse` |
+| `GET /` | Vitrine TravelBot Maroc et parcours signatures |
+| `GET /planner` | Planificateur interactif |
+| `GET /landing.js`, `GET /landing.css` | Assets de la vitrine multilingue |
+| `GET /travel.js` | Script du planificateur |
+| `GET /health` | État du service, mode actif et modèle configuré |
+| `GET /api/questions` | Questions de démarrage rapide |
+| `GET /api/regions` | Régions disponibles dans la base |
+| `POST /api/chat` | Compatibilité avec les questions de démarrage; délègue au planificateur |
+| `POST /api/plan` | Planification selon formulaire `TripRequest`; réponse `TravelBotResponse` |
 
-Erreurs : `400` si la question est inconnue, `503` ou `502` si OpenAI et le fichier de secours sont tous deux indisponibles.
+Le mode API injecte le contexte territorial filtré et les modules de compétences pertinents dans le prompt OpenAI. Si le modèle est indisponible ou renvoie un plan incohérent, le serveur produit un plan local depuis la même base.
 
-## 5. Format des réponses
+## Modèles et connaissances
 
-Toutes les réponses suivent le même schéma, `TravelBotResponse`. Seul le champ lié à la question est rempli.
+`schemas.py` définit `TripRequest`, ses intérêts, les recommandations géolocalisées, l'estimation MAD ventilée et les journées d'itinéraire. La demande accepte les régions souhaitées, la durée, la taille du groupe, le niveau de budget, les priorités halal/spirituelles, la langue (`fr`, `ar`, `en`) et des notes libres.
 
-| Champ | Contenu | destinations | budget | itinerary |
-|---|---|:---:|:---:|:---:|
-| `reply` | Message affiché dans le chat | rempli | rempli | rempli |
-| `destinations` | Liste de villes (ville, pays, points forts, jours conseillés) | rempli | vide | vide |
-| `estimated_budget` | Fourchette min/max, devise, détail | vide | rempli | vide |
-| `itinerary` | Programme jour par jour (jour, titre, activités) | vide | vide | rempli |
+`knowledge_engine.py` charge les destinations, filtre par région, classe selon les intérêts, le niveau budgétaire et la durée, puis construit les journées et le budget par personne et par groupe. Les coûts sont des repères indicatifs, pas des prix en direct. Les notes de connectivité signalent les axes ONCF ou les accès routiers à vérifier.
 
-## 6. Règles de contrôle
+`data/morocco_destinations.json` couvre sept régions administratives avec des villes, médinas, sites archéologiques, reliefs, littoraux, oasis et destinations thermales. Le Géoparc mondial UNESCO du M’Goun est représenté depuis Azilal; les geosites et conditions d’accès restent à confirmer localement. Son estimation budgétaire est un repère provisoire par analogie avec une destination de montagne et cette réserve est affichée dans les hypothèses. `data/research_lenses.json` relie des documents de recherche et de conception aux destinations, en affichant leur statut et leurs limites d'interprétation. Les informations d'ouverture, les temps de route, les horaires, les conditions météo et les services d'hébergement doivent être confirmés avant le voyage.
 
-Avant d'afficher une réponse d'OpenAI, le serveur vérifie qu'elle reste dans le sujet. En cas d'échec, il utilise la réponse de secours.
+`skills_prompts.py` fournit les consignes de géographie territoriale, d'interprétation patrimoniale, d'accueil halal/spirituel et de budget transparent. Elles sont ajoutées selon les priorités exprimées.
 
-| Question | Condition |
-|---|---|
-| destinations | Les villes renvoyées sont exactement Sousse et Monastir |
-| budget | `estimated_budget` est rempli et la réponse parle de Sousse ou Monastir |
-| itinerary | `itinerary` n'est pas vide et la réponse parle de Sousse ou Monastir |
+La vitrine présente des parcours signatures et renvoie vers le planificateur. Les modèles Zerhoun et Rif préremplissent la région, la durée, les intérêts et les notes de voyage; le séjour Sakan issu du flyer ouvre une demande d'information par e-mail. Les offres et prix du flyer restent à reconfirmer auprès du prestataire.
 
-La réponse de secours est aussi utilisée quand OpenAI renvoie une erreur, quand aucune clé n'est configurée, ou quand le mode test est activé.
+La carte Leaflet affiche les destinations recommandées, les étapes numérotées et le tracé ordonné de l'itinéraire. Si le CDN Leaflet ou les tuiles cartographiques ne sont pas accessibles, un message de repli est affiché et les listes restent disponibles. L'interface, la sortie mock et les prompts prennent en charge le français, l'arabe (RTL) et l'anglais. Les boutons d'export impriment/enregistrent en PDF, ou téléchargent le plan en JSON ou texte.
 
-## 7. Fichiers
+## Fichiers principaux
 
 | Fichier | Rôle |
 |---|---|
-| `app.py` | Serveur FastAPI : routes, questions, appel OpenAI, contrôle, secours |
-| `travel.html` | Structure et style de la page (discussion à gauche, résultats à droite) |
-| `travel.js` | Boutons, appel au serveur, affichage des sections |
-| `reponses_chatbot.json` | Réponses de secours, une par question |
-| `serveur.py` | Lanceur : démarre le serveur et ouvre le navigateur |
-| `requirements.txt` | Paquets Python à installer |
+| `app.py` | Routes FastAPI, appel OpenAI et réponses de secours générées |
+| `schemas.py` | Contrats Pydantic partagés |
+| `knowledge_engine.py` | Recherche, classement et planification locale |
+| `skills_prompts.py` | Modules de consignes par domaine |
+| `data/morocco_destinations.json` | Base territoriale marocaine |
+| `travel.html`, `travel.js` | Formulaire, questions rapides et affichage des résultats |
+| `travel_chatbot.py` | Interface CLI OpenAI, utilisant les schémas partagés |
+| `requirements.txt` | Dépendances Python épinglées |
+| `.env.example` | Exemple de configuration locale |
 
-## 8. Configuration
+## Configuration et lancement
 
-Le serveur lit ses réglages dans les variables d'environnement :
+Copier `.env.example` vers `.env`. Pour tester le planificateur hors ligne, garder `USE_MOCK=1`. Pour les réponses générées, configurer `OPENAI_API_KEY` et `USE_MOCK=0`. `OPENAI_MODEL` vaut `gpt-4o-mini` par défaut.
 
-| Variable | Rôle | Défaut |
-|---|---|---|
-| `OPENAI_API_KEY` | Clé OpenAI (obligatoire pour les réponses générées) | aucune |
-| `OPENAI_MODEL` | Modèle utilisé | `gpt-6-luna` |
-| `USE_MOCK` | `1` : n'appelle pas OpenAI, utilise le fichier JSON | `0` |
-| `PORT` | Port du serveur | `8000` |
-| `OPEN_BROWSER` | `0` : n'ouvre pas le navigateur au démarrage | `1` |
-
-Aucune clé ni aucun secret ne figure dans le dépôt.
-
-## 9. Installation et lancement
-
-```bash
-python -m venv .venv
-.venv\Scripts\activate          # Windows
-pip install -r requirements.txt
+```powershell
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
 python serveur.py
 ```
 
-Ouvrir ensuite http://127.0.0.1:8000.
+Le serveur s'ouvre sur `http://127.0.0.1:8000`. `OPEN_BROWSER=0` désactive l'ouverture automatique. Le point de santé est `http://127.0.0.1:8000/health`.
 
-## 10. Sécurité et coût
+## Limites connues
 
-- Les secrets restent hors du dépôt Git.
-- L'affichage utilise `textContent` : aucun HTML venant du modèle n'est injecté dans la page.
-- Chaque clic appelle l'API OpenAI, donc le coût suit l'usage. Fixer une limite de dépense dans le compte OpenAI avant toute mise en ligne.
-
-## 11. Évolutions possibles
-
-- Mettre en cache les réponses des 3 questions pour réduire le coût et accélérer l'affichage.
-- Ajouter un choix de ville (Sousse ou Monastir) avec un budget et un itinéraire adaptés.
-- Déployer sur un hébergeur Python (Render, Railway ou Cloud Run).
+- Les coordonnées et itinéraires sont des repères de visualisation, pas des données de navigation en temps réel.
+- Les estimations sont indicatives; elles ne consultent pas les tarifs, disponibilités ou calendriers en direct.
+- La couverture de données est un socle, pas une base exhaustive du patrimoine marocain.
+- Les offres commerciales citées dans les documents fournis ne sont pas vérifiées et ne sont pas réservables dans le prototype.
+- Les demandes e-mail reposent sur le client de messagerie du visiteur; le serveur ne stocke pas les prospects.
+- Le prototype n'intègre pas de paiement, de disponibilité fournisseur en direct, de CRM ni de confirmation de réservation.

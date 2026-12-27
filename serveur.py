@@ -18,7 +18,7 @@ def ouvrir_navigateur():
 
 
 if __name__ == "__main__":
-    print(f"TravelBot démarre sur {URL}  (Ctrl + C pour arrêter)")
+    print(f"TravelBot Maroc démarre sur {URL}  (Ctrl + C pour arrêter)")
     # Ouvre le navigateur 1,5 s après le démarrage (désactivable avec OPEN_BROWSER=0)
     if os.getenv("OPEN_BROWSER", "1") == "1":
         Timer(1.5, ouvrir_navigateur).start()
