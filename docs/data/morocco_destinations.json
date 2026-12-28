@@ -1,0 +1,1246 @@
+[
+  {
+    "id": "fes-medina",
+    "name": "Médina de Fès",
+    "region": "Fès-Meknès",
+    "coordinates": {
+      "lat": 34.0643,
+      "lng": -4.9998
+    },
+    "category": "imperial_city",
+    "cultural_historical_heritage": [
+      "Fès el-Bali et son tissu urbain médiéval",
+      "Mosquée-université Al Quaraouiyine (accès intérieur réservé aux fidèles)",
+      "Médersa Bou Inania",
+      "Fondouk Nejjarine",
+      "Tanneries Chouara"
+    ],
+    "natural_heritage": [
+      "Vallée du Sebou et collines du Saïs à l'échelle régionale"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Mosquées historiques et contemporaines dans la médina; respecter les règles d'accès des lieux de culte.",
+      "food": "Cuisine fassie et options halal courantes; confirmer auprès de chaque établissement.",
+      "lodging": "Riads familiaux et maisons d'hôtes; vérifier politique alcool, intimité, accessibilité et services avant réservation."
+    },
+    "spiritual_contemplative": [
+      "Héritage des médersas et du savoir religieux",
+      "Zaouïas et sanctuaires à observer selon les règles locales",
+      "Ruelles calmes tôt le matin"
+    ],
+    "connectivity": {
+      "oncf": "Gare ONCF de Fès; liaison ferroviaire sur l'axe Rabat–Meknès–Fès.",
+      "airport": "Aéroport Fès-Saïss (FEZ), environ 15 km au sud du centre.",
+      "road": "Accès médina en voiture limité; rejoindre les portes de la ville puis continuer à pied ou en petit taxi."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 350,
+      "midrange": 850,
+      "premium": 1900
+    },
+    "best_seasons": [
+      "printemps",
+      "automne"
+    ],
+    "recommended_duration_days": 2
+  },
+  {
+    "id": "meknes",
+    "name": "Meknès",
+    "region": "Fès-Meknès",
+    "coordinates": {
+      "lat": 33.895,
+      "lng": -5.5547
+    },
+    "category": "imperial_city",
+    "cultural_historical_heritage": [
+      "Médina et place El Hedim",
+      "Bab Mansour",
+      "Ensemble monumental de Moulay Ismaïl",
+      "Bassins de l'Agdal"
+    ],
+    "natural_heritage": [
+      "Plaine agricole du Saïs",
+      "Paysages de l'oued Boufekrane"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Mosquées de quartier; accès aux espaces de culte selon les règles locales.",
+      "food": "Cuisine marocaine et options halal courantes; demander les détails au restaurant.",
+      "lodging": "Hôtels et maisons d'hôtes; confirmer équipements familiaux et politique alcool."
+    },
+    "spiritual_contemplative": [
+      "Histoire des sanctuaires et de la ville impériale",
+      "Jardins et bassins pour une pause paisible"
+    ],
+    "connectivity": {
+      "oncf": "Gare Meknès Al Amir sur l'axe ferroviaire Fès–Rabat–Casablanca.",
+      "airport": "Aéroport Fès-Saïss (FEZ), environ 70 km; vérifier les transferts.",
+      "road": "Environ 60 km par route depuis Fès; temps variable selon circulation."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 300,
+      "midrange": 750,
+      "premium": 1700
+    },
+    "best_seasons": [
+      "printemps",
+      "automne"
+    ],
+    "recommended_duration_days": 1
+  },
+  {
+    "id": "volubilis",
+    "name": "Volubilis",
+    "region": "Fès-Meknès",
+    "coordinates": {
+      "lat": 34.0736,
+      "lng": -5.5547
+    },
+    "category": "archaeological",
+    "cultural_historical_heritage": [
+      "Site archéologique romain de Volubilis, inscrit au patrimoine mondial de l'UNESCO",
+      "Arc de Caracalla",
+      "Mosaïques et vestiges de la cité antique"
+    ],
+    "natural_heritage": [
+      "Paysage de collines cultivées près de Moulay Idriss Zerhoun"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Prévoir les pauses de prière dans les localités voisines; équipements sur site à confirmer.",
+      "food": "Choix de restauration limité sur le site; apporter de l'eau et planifier le repas.",
+      "lodging": "Séjourner à Meknès ou Moulay Idriss; vérifier les services des hébergements."
+    },
+    "spiritual_contemplative": [
+      "Interpréter le site comme un palimpseste historique sans confondre les périodes",
+      "Vues ouvertes propices à une visite calme"
+    ],
+    "connectivity": {
+      "oncf": "Pas de gare sur le site; gare ONCF de Meknès puis route.",
+      "airport": "Aéroport Fès-Saïss (FEZ); route via Meknès.",
+      "road": "Environ 30 km au nord de Meknès; taxi réservé ou excursion organisée recommandés."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 250,
+      "midrange": 650,
+      "premium": 1500
+    },
+    "best_seasons": [
+      "printemps",
+      "automne"
+    ],
+    "recommended_duration_days": 1
+  },
+  {
+    "id": "moulay-idriss",
+    "name": "Moulay Idriss Zerhoun",
+    "region": "Fès-Meknès",
+    "coordinates": {
+      "lat": 34.0553,
+      "lng": -5.5209
+    },
+    "category": "spiritual_thermal",
+    "cultural_historical_heritage": [
+      "Ville historique associée à Idriss Ier",
+      "Sanctuaire de Moulay Idriss (lieu de culte; accès réglementé)",
+      "Architecture en terrasses du Zerhoun"
+    ],
+    "natural_heritage": [
+      "Relief du Jbel Zerhoun",
+      "Oliveraies et collines du Saïs"
+    ],
+    "geopark_project": {
+      "name": "Zerhoun–Oualili",
+      "status": "Projet en développement; ce n'est pas un géoparc labellisé par l'UNESCO.",
+      "scope": [
+        "Site archéologique de Volubilis",
+        "Sources de Moulay Idriss",
+        "Géologie du Moyen Atlas"
+      ],
+      "contemplative_experience": "Proposition TravelBot Maroc, et non programme officiel: observer le relief et les paysages, relier prudemment géologie, eau et implantation humaine, puis proposer un temps de contemplation libre. Distinguer les faits documentés des interprétations personnelles et respecter le caractère sacré des lieux.",
+      "reference_url": "https://geoparcmgoun.ma/unesco/national-geoparks"
+    },
+    "halal_muslim_friendly": {
+      "prayer": "Ville de tradition religieuse avec mosquées; observer les consignes et la tenue appropriée.",
+      "food": "Cuisine locale; confirmer les ingrédients et horaires.",
+      "lodging": "Maisons d'hôtes modestes et options à Meknès; vérifier les équipements en amont."
+    },
+    "spiritual_contemplative": [
+      "Patrimoine de pèlerinage marocain",
+      "Promenade tranquille dans les ruelles en dehors des temps d'affluence"
+    ],
+    "connectivity": {
+      "oncf": "Pas de gare ONCF; accès routier depuis Meknès.",
+      "airport": "Aéroport Fès-Saïss (FEZ), environ 80 km par route.",
+      "road": "Environ 25 km de Volubilis et 30 km de Meknès; rues pentues, prévoir marche."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 250,
+      "midrange": 600,
+      "premium": 1300
+    },
+    "best_seasons": [
+      "printemps",
+      "automne"
+    ],
+    "recommended_duration_days": 1
+  },
+  {
+    "id": "ifrane-middle-atlas",
+    "name": "Ifrane et cédraies du Moyen Atlas",
+    "region": "Fès-Meknès",
+    "coordinates": {
+      "lat": 33.5267,
+      "lng": -5.11
+    },
+    "category": "nature_mountain",
+    "cultural_historical_heritage": [
+      "Centre d'Ifrane et architecture de montagne",
+      "Villages et traditions amazighes du Moyen Atlas"
+    ],
+    "natural_heritage": [
+      "Cédraie d'Azrou et habitats du cèdre de l'Atlas",
+      "Lacs et prairies d'altitude",
+      "Parc national d'Ifrane"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Mosquées présentes dans les villes; prévoir les pauses sur les excursions.",
+      "food": "Cuisine locale et options halal en ville; choix réduit dans les espaces forestiers.",
+      "lodging": "Hébergements familiaux à Ifrane et Azrou; confirmer services et chauffage en saison froide."
+    },
+    "spiritual_contemplative": [
+      "Marches contemplatives dans les forêts en restant sur les sentiers",
+      "Paysages de lacs et de cèdres"
+    ],
+    "connectivity": {
+      "oncf": "Pas de gare ONCF à Ifrane; gares de Meknès ou Fès puis route.",
+      "airport": "Aéroport Fès-Saïss (FEZ), environ 60 km.",
+      "road": "Routes de montagne depuis Fès/Meknès; conditions hivernales variables, vérifier avant départ."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 400,
+      "midrange": 1000,
+      "premium": 2400
+    },
+    "best_seasons": [
+      "printemps",
+      "été",
+      "automne"
+    ],
+    "recommended_duration_days": 2
+  },
+  {
+    "id": "moulay-yacoub",
+    "name": "Moulay Yacoub",
+    "region": "Fès-Meknès",
+    "coordinates": {
+      "lat": 34.0875,
+      "lng": -5.1819
+    },
+    "category": "spiritual_thermal",
+    "cultural_historical_heritage": [
+      "Station thermale historique connue pour ses eaux chaudes"
+    ],
+    "natural_heritage": [
+      "Relief vallonné et sources thermales"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Mosquées dans la localité; demander au centre thermal les espaces et horaires disponibles.",
+      "food": "Options locales à confirmer; demander les ingrédients.",
+      "lodging": "Hébergement thermal et maisons d'hôtes selon saison; vérifier accessibilité et services."
+    },
+    "spiritual_contemplative": [
+      "Séjour de repos et de bien-être sans promesse médicale",
+      "Temps calme dans les collines"
+    ],
+    "connectivity": {
+      "oncf": "Pas de gare; liaison routière depuis Fès.",
+      "airport": "Aéroport Fès-Saïss (FEZ), environ 30 km.",
+      "road": "Environ 20 km au nord-ouest de Fès; taxi ou véhicule."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 350,
+      "midrange": 850,
+      "premium": 1800
+    },
+    "best_seasons": [
+      "printemps",
+      "automne",
+      "hiver doux"
+    ],
+    "recommended_duration_days": 1
+  },
+  {
+    "id": "sidi-harazem",
+    "name": "Sidi Harazem",
+    "region": "Fès-Meknès",
+    "coordinates": {
+      "lat": 34.0057,
+      "lng": -4.8858
+    },
+    "category": "spiritual_thermal",
+    "cultural_historical_heritage": [
+      "Station thermale et lieu de villégiature historique"
+    ],
+    "natural_heritage": [
+      "Source minérale et paysage de piémont"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Espaces de prière à confirmer selon les équipements ouverts.",
+      "food": "Prévoir de confirmer les options de restauration et les horaires.",
+      "lodging": "Disponibilité des installations à vérifier avant le déplacement."
+    },
+    "spiritual_contemplative": [
+      "Pause calme autour de la source; respecter les usages du lieu"
+    ],
+    "connectivity": {
+      "oncf": "Pas de gare ONCF; accès par route depuis Fès.",
+      "airport": "Aéroport Fès-Saïss (FEZ), environ 20 km.",
+      "road": "Environ 12 km à l'est de Fès; vérifier les services ouverts avant visite."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 250,
+      "midrange": 600,
+      "premium": 1300
+    },
+    "best_seasons": [
+      "printemps",
+      "automne"
+    ],
+    "recommended_duration_days": 1
+  },
+  {
+    "id": "marrakech-medina",
+    "name": "Médina de Marrakech",
+    "region": "Marrakech-Safi",
+    "coordinates": {
+      "lat": 31.6295,
+      "lng": -7.9811
+    },
+    "category": "imperial_city",
+    "cultural_historical_heritage": [
+      "Mosquée Koutoubia (accès intérieur réservé aux fidèles)",
+      "Palais de la Bahia",
+      "Médersa Ben Youssef",
+      "Place Jemaa el-Fna et patrimoine immatériel"
+    ],
+    "natural_heritage": [
+      "Palmeraie et jardins historiques",
+      "Piémont du Haut Atlas à l'horizon sud"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Mosquées nombreuses; non-musulmans généralement limités aux espaces extérieurs des mosquées historiques.",
+      "food": "Cuisine marocaine et options halal variées; vérifier les pratiques propres à l'établissement.",
+      "lodging": "Riads familiaux nombreux; confirmer politique alcool, intimité, climatisation et accès bagages."
+    },
+    "spiritual_contemplative": [
+      "Jardins et espaces de calme",
+      "Histoire des médersas et fondations pieuses",
+      "Respecter les temps de prière et la vie des quartiers"
+    ],
+    "connectivity": {
+      "oncf": "Gare ONCF de Marrakech sur l'axe Casablanca–Rabat–Fès; horaires à vérifier auprès de l'opérateur.",
+      "airport": "Aéroport Marrakech-Ménara (RAK), environ 6 km du centre.",
+      "road": "Réseau routier urbain dense; médina piétonne en grande partie."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 450,
+      "midrange": 1200,
+      "premium": 3200
+    },
+    "best_seasons": [
+      "printemps",
+      "automne",
+      "hiver"
+    ],
+    "recommended_duration_days": 2
+  },
+  {
+    "id": "ourika",
+    "name": "Vallée de l'Ourika",
+    "region": "Marrakech-Safi",
+    "coordinates": {
+      "lat": 31.3367,
+      "lng": -7.7667
+    },
+    "category": "nature_mountain",
+    "cultural_historical_heritage": [
+      "Villages amazighs et architecture de vallée",
+      "Marchés ruraux selon le jour et la localité"
+    ],
+    "natural_heritage": [
+      "Vallée de l'oued Ourika",
+      "Contreforts du Haut Atlas",
+      "Cascades de Setti Fatma (sentier et débit saisonniers)"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Mosquées de village; demander discrètement les espaces appropriés.",
+      "food": "Cuisine locale souvent adaptée; confirmer ingrédients et hygiène.",
+      "lodging": "Gîtes et maisons d'hôtes; confirmer services, eau chaude et conditions d'accès."
+    },
+    "spiritual_contemplative": [
+      "Marche lente en vallée et paysages de montagne",
+      "Rencontres respectueuses avec les communautés locales"
+    ],
+    "connectivity": {
+      "oncf": "Pas de train; route depuis Marrakech.",
+      "airport": "Aéroport Marrakech-Ménara (RAK), puis route.",
+      "road": "Environ 35–65 km selon le point visé; circulation chargée certains jours, risques météo en montagne."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 350,
+      "midrange": 900,
+      "premium": 2200
+    },
+    "best_seasons": [
+      "printemps",
+      "été",
+      "automne"
+    ],
+    "recommended_duration_days": 1
+  },
+  {
+    "id": "imlil-toubkal",
+    "name": "Imlil et massif du Toubkal",
+    "region": "Marrakech-Safi",
+    "coordinates": {
+      "lat": 31.137,
+      "lng": -7.915
+    },
+    "category": "nature_mountain",
+    "cultural_historical_heritage": [
+      "Villages amazighs du Haut Atlas",
+      "Architecture de montagne et pratiques pastorales"
+    ],
+    "natural_heritage": [
+      "Parc national de Toubkal",
+      "Vallées et sommets du Haut Atlas",
+      "Sentiers d'altitude soumis aux conditions saisonnières"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Mosquées de village; organiser les pauses avec le guide.",
+      "food": "Cuisine locale; vérifier les provisions pour randonnées.",
+      "lodging": "Gîtes et refuges selon itinéraire; vérifier capacité, réservation, équipements et accompagnement."
+    },
+    "spiritual_contemplative": [
+      "Silence et contemplation en montagne",
+      "Voyage respectueux des villages et des usages locaux"
+    ],
+    "connectivity": {
+      "oncf": "Pas de train; route via Marrakech.",
+      "airport": "Aéroport Marrakech-Ménara (RAK), environ 65 km par route.",
+      "road": "Route de montagne jusqu'à Imlil; randonnées d'altitude à planifier avec accompagnement qualifié et météo vérifiée."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 500,
+      "midrange": 1300,
+      "premium": 3200
+    },
+    "best_seasons": [
+      "printemps",
+      "été",
+      "début automne"
+    ],
+    "recommended_duration_days": 2
+  },
+  {
+    "id": "essaouira",
+    "name": "Essaouira (Mogador)",
+    "region": "Marrakech-Safi",
+    "coordinates": {
+      "lat": 31.5085,
+      "lng": -9.7595
+    },
+    "category": "coastal",
+    "cultural_historical_heritage": [
+      "Médina d'Essaouira, patrimoine mondial de l'UNESCO",
+      "Remparts et port historique",
+      "Patrimoine gnaoua et artisanat du bois"
+    ],
+    "natural_heritage": [
+      "Littoral atlantique et plages venteuses",
+      "Forêts d'arganiers de l'arrière-pays"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Mosquées de la médina; se renseigner sur les horaires et accès.",
+      "food": "Poissons et cuisine marocaine; demander confirmation sur ingrédients et préparation.",
+      "lodging": "Riads et hébergements familiaux; vérifier politique alcool et options famille."
+    },
+    "spiritual_contemplative": [
+      "Promenade paisible sur les remparts et la plage",
+      "Héritage musical gnaoua à aborder dans son contexte"
+    ],
+    "connectivity": {
+      "oncf": "Pas de gare ONCF; autocars et route depuis Marrakech ou Safi.",
+      "airport": "Aéroport Essaouira-Mogador (ESU), desserte variable; vérifier les vols.",
+      "road": "Environ 175 km de Marrakech; autocar ou voiture, temps variable."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 400,
+      "midrange": 1000,
+      "premium": 2600
+    },
+    "best_seasons": [
+      "printemps",
+      "automne",
+      "hiver doux"
+    ],
+    "recommended_duration_days": 2
+  },
+  {
+    "id": "tangier",
+    "name": "Tanger",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "coordinates": {
+      "lat": 35.7595,
+      "lng": -5.834
+    },
+    "category": "coastal",
+    "cultural_historical_heritage": [
+      "Kasbah et médina",
+      "Grand Socco et Petit Socco",
+      "Histoire portuaire du détroit"
+    ],
+    "natural_heritage": [
+      "Cap Spartel et rencontre Atlantique-Méditerranée",
+      "Grottes d'Hercule (conditions d'accès à vérifier)",
+      "Littoral du détroit de Gibraltar"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Mosquées de quartier; organiser visites et horaires en conséquence.",
+      "food": "Cuisine du nord et options halal courantes; confirmer auprès des établissements.",
+      "lodging": "Hôtels et maisons d'hôtes de gamme variée; vérifier politique alcool et options famille."
+    },
+    "spiritual_contemplative": [
+      "Jardins de la Kasbah et points de vue du détroit",
+      "Patrimoine religieux de la médina, en respectant les lieux de culte"
+    ],
+    "connectivity": {
+      "oncf": "Gare Tanger-Ville desservie par Al Boraq et trains ONCF; confirmer horaires et travaux.",
+      "airport": "Aéroport Tanger-Ibn Battouta (TNG), environ 12 km.",
+      "road": "Autoroute A1 vers Rabat; circulation urbaine à prévoir."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 400,
+      "midrange": 1000,
+      "premium": 2700
+    },
+    "best_seasons": [
+      "printemps",
+      "été",
+      "début automne"
+    ],
+    "recommended_duration_days": 2
+  },
+  {
+    "id": "tetouan",
+    "name": "Tétouan",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "coordinates": {
+      "lat": 35.5889,
+      "lng": -5.3626
+    },
+    "category": "imperial_city",
+    "cultural_historical_heritage": [
+      "Médina de Tétouan inscrite au patrimoine mondial de l'UNESCO",
+      "Artisanat et héritage andalou",
+      "Quartier espagnol du début du XXe siècle"
+    ],
+    "natural_heritage": [
+      "Piémont du Rif",
+      "Littoral méditerranéen proche"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Mosquées dans les quartiers; accès intérieur réservé aux fidèles.",
+      "food": "Cuisine locale et options halal courantes; confirmer auprès du restaurant.",
+      "lodging": "Maisons d'hôtes et hôtels; vérifier les services familiaux et politique alcool."
+    },
+    "spiritual_contemplative": [
+      "Médina propice à la marche patrimoniale",
+      "Architecture des médersas et lieux de savoir"
+    ],
+    "connectivity": {
+      "oncf": "Pas de gare ONCF à Tétouan; gare de Tanger ou autocar puis route.",
+      "airport": "Aéroport Tétouan-Sania R'mel (TTU), proche du centre; desserte à vérifier.",
+      "road": "Environ 60 km de Tanger; route via M'diq ou autoroute selon trajet."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 300,
+      "midrange": 750,
+      "premium": 1900
+    },
+    "best_seasons": [
+      "printemps",
+      "automne"
+    ],
+    "recommended_duration_days": 1
+  },
+  {
+    "id": "chefchaouen",
+    "name": "Chefchaouen",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "coordinates": {
+      "lat": 35.1688,
+      "lng": -5.2636
+    },
+    "category": "nature_mountain",
+    "cultural_historical_heritage": [
+      "Kasbah et médina",
+      "Architecture urbaine rifaine et artisanat"
+    ],
+    "natural_heritage": [
+      "Montagnes du Rif",
+      "Parc national de Talassemtane à proximité",
+      "Sources et cascades de la région selon saison"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Mosquées de la médina; respecter les horaires et le calme du quartier.",
+      "food": "Cuisine marocaine avec options halal courantes; demander confirmation.",
+      "lodging": "Riads et maisons d'hôtes; vérifier intimité, accès pentu et politique alcool."
+    },
+    "spiritual_contemplative": [
+      "Médina à parcourir lentement en dehors des pics d'affluence",
+      "Randonnées contemplatives avec guide local si nécessaire"
+    ],
+    "connectivity": {
+      "oncf": "Pas de gare ONCF; autocars/route depuis Tanger, Tétouan ou Fès.",
+      "airport": "Aéroport Tétouan-Sania R'mel (TTU), environ 70 km; autres options selon vols.",
+      "road": "Routes montagneuses; compter une marge pour les trajets et conditions météo."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 350,
+      "midrange": 850,
+      "premium": 2100
+    },
+    "best_seasons": [
+      "printemps",
+      "été",
+      "début automne"
+    ],
+    "recommended_duration_days": 2
+  },
+  {
+    "id": "tamuda",
+    "name": "Tamuda",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "coordinates": {
+      "lat": 35.5668,
+      "lng": -5.3748
+    },
+    "category": "archaeological",
+    "cultural_historical_heritage": [
+      "Vestiges de l'antique Tamuda près de Tétouan",
+      "Histoire maurétanienne et romaine du nord du Maroc"
+    ],
+    "natural_heritage": [
+      "Plaine de l'oued Martil et piémont du Rif"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Prévoir les pauses dans Tétouan; services sur site à confirmer.",
+      "food": "Restauration à organiser dans Tétouan.",
+      "lodging": "Hébergement conseillé à Tétouan; vérifier les options."
+    },
+    "spiritual_contemplative": [
+      "Découverte archéologique contextualisée; site distinct des lieux de culte contemporains"
+    ],
+    "connectivity": {
+      "oncf": "Pas de gare; route courte depuis Tétouan.",
+      "airport": "Aéroport Tétouan-Sania R'mel (TTU), à proximité.",
+      "road": "Aux abords de Tétouan; vérifier l'ouverture et l'accès au site avant visite."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 250,
+      "midrange": 600,
+      "premium": 1400
+    },
+    "best_seasons": [
+      "printemps",
+      "automne"
+    ],
+    "recommended_duration_days": 1
+  },
+  {
+    "id": "lixus",
+    "name": "Lixus",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "coordinates": {
+      "lat": 35.1986,
+      "lng": -6.1023
+    },
+    "category": "archaeological",
+    "cultural_historical_heritage": [
+      "Site archéologique de Lixus près de Larache",
+      "Vestiges phéniciens, maurétaniens et romains"
+    ],
+    "natural_heritage": [
+      "Estuaire du Loukkos",
+      "Paysages de la côte atlantique nord"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Prévoir les pauses à Larache; équipements du site à confirmer.",
+      "food": "Options de restauration à Larache; vérifier les horaires.",
+      "lodging": "Hébergement à Larache ou Tanger selon l'itinéraire."
+    },
+    "spiritual_contemplative": [
+      "Vue sur l'estuaire et lecture contemplative des strates historiques"
+    ],
+    "connectivity": {
+      "oncf": "Pas de gare à Lixus; Larache desservie par autocars, gare ONCF non présente.",
+      "airport": "Aéroport Tanger-Ibn Battouta (TNG), environ 100 km.",
+      "road": "Près de Larache, sur l'axe autoroutier Tanger–Rabat; accès final par route locale."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 250,
+      "midrange": 600,
+      "premium": 1400
+    },
+    "best_seasons": [
+      "printemps",
+      "automne"
+    ],
+    "recommended_duration_days": 1
+  },
+  {
+    "id": "al-hoceima",
+    "name": "Al Hoceïma et le Rif méditerranéen",
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "coordinates": {
+      "lat": 35.2517,
+      "lng": -3.9372
+    },
+    "category": "coastal",
+    "cultural_historical_heritage": [
+      "Patrimoine rifain et mémoire locale",
+      "Architecture et traditions côtières"
+    ],
+    "natural_heritage": [
+      "Parc national d'Al Hoceïma",
+      "Falaises, criques et habitats marins méditerranéens",
+      "Massif rifain"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Mosquées de ville; organiser les sorties nature selon horaires.",
+      "food": "Cuisine de la mer et options halal; vérifier ingrédients et préparation.",
+      "lodging": "Hôtels et maisons familiales; confirmer services et accès aux plages."
+    },
+    "spiritual_contemplative": [
+      "Paysages marins et sentiers côtiers pour des pauses contemplatives",
+      "Approche respectueuse des communautés rifaines"
+    ],
+    "connectivity": {
+      "oncf": "Pas de gare ONCF; autocars ou route depuis Tétouan, Nador ou Fès.",
+      "airport": "Aéroport Cherif Al Idrissi (AHU), environ 15 km.",
+      "road": "Routes côtières et montagneuses; prévoir du temps et vérifier les conditions."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 350,
+      "midrange": 900,
+      "premium": 2300
+    },
+    "best_seasons": [
+      "fin printemps",
+      "été",
+      "début automne"
+    ],
+    "recommended_duration_days": 2
+  },
+  {
+    "id": "rabat",
+    "name": "Rabat",
+    "region": "Rabat-Salé-Kénitra",
+    "coordinates": {
+      "lat": 34.0209,
+      "lng": -6.8416
+    },
+    "category": "imperial_city",
+    "cultural_historical_heritage": [
+      "Tour Hassan et mausolée Mohammed V",
+      "Kasbah des Oudayas",
+      "Chellah",
+      "Rabat, capitale moderne et ville historique inscrite à l'UNESCO"
+    ],
+    "natural_heritage": [
+      "Estuaire du Bouregreg",
+      "Littoral atlantique et jardins urbains"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Mosquées de quartier; plusieurs équipements urbains.",
+      "food": "Large choix de cuisine marocaine et options halal; vérifier au cas par cas.",
+      "lodging": "Hôtels, riads et hébergements familiaux; comparer localisation et politique alcool."
+    },
+    "spiritual_contemplative": [
+      "Jardins des Oudayas et Chellah",
+      "Héritage religieux et dynastique à interpréter avec respect"
+    ],
+    "connectivity": {
+      "oncf": "Gares Rabat Agdal et Rabat Ville sur le réseau ONCF; gare Al Boraq selon trajet.",
+      "airport": "Aéroport Rabat-Salé (RBA), environ 10 km.",
+      "road": "Autoroute A1 et réseau urbain; prévoir circulation aux heures de pointe."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 400,
+      "midrange": 1000,
+      "premium": 2800
+    },
+    "best_seasons": [
+      "printemps",
+      "automne"
+    ],
+    "recommended_duration_days": 2
+  },
+  {
+    "id": "sale",
+    "name": "Salé",
+    "region": "Rabat-Salé-Kénitra",
+    "coordinates": {
+      "lat": 34.0372,
+      "lng": -6.8185
+    },
+    "category": "imperial_city",
+    "cultural_historical_heritage": [
+      "Médina de Salé",
+      "Médersa mérinide",
+      "Bab Lamrissa et histoire maritime"
+    ],
+    "natural_heritage": [
+      "Rives du Bouregreg",
+      "Plages atlantiques au nord de l'agglomération"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Mosquées historiques et de quartier; respecter les règles locales.",
+      "food": "Cuisine marocaine; vérifier les ingrédients auprès des restaurants.",
+      "lodging": "Hébergement possible à Salé ou Rabat; vérifier l'adresse et les options famille."
+    },
+    "spiritual_contemplative": [
+      "Histoire savante et religieuse de la médina",
+      "Promenade sur les rives du Bouregreg"
+    ],
+    "connectivity": {
+      "oncf": "Gare Salé-Ville sur le réseau ONCF; tramway Rabat–Salé dans l'agglomération.",
+      "airport": "Aéroport Rabat-Salé (RBA), proche de la ville.",
+      "road": "Ponts du Bouregreg vers Rabat; circulation urbaine variable."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 300,
+      "midrange": 750,
+      "premium": 1800
+    },
+    "best_seasons": [
+      "printemps",
+      "automne"
+    ],
+    "recommended_duration_days": 1
+  },
+  {
+    "id": "merzouga-erg-chebbi",
+    "name": "Merzouga et Erg Chebbi",
+    "region": "Drâa-Tafilalet",
+    "coordinates": {
+      "lat": 31.0802,
+      "lng": -4.0134
+    },
+    "category": "desert_oasis",
+    "cultural_historical_heritage": [
+      "Culture amazighe et saharienne",
+      "Ksour et oasis du Tafilalet à l'échelle régionale",
+      "Traditions nomades à aborder avec guides locaux"
+    ],
+    "natural_heritage": [
+      "Dunes de l'Erg Chebbi",
+      "Oasis et milieux arides",
+      "Ciel nocturne du désert"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Mosquées dans les villages; coordonner les pauses avec l'organisateur de bivouac.",
+      "food": "Cuisine locale; préciser besoins alimentaires lors de la réservation.",
+      "lodging": "Campements et maisons d'hôtes; confirmer alcool, sanitaires, intimité, sécurité et conditions météo."
+    },
+    "spiritual_contemplative": [
+      "Lever ou coucher de soleil en silence avec guide et respect des écosystèmes",
+      "Éviter toute mise en scène intrusive des communautés locales"
+    ],
+    "connectivity": {
+      "oncf": "Pas de train; autocars/route via Errachidia ou Ouarzazate.",
+      "airport": "Aéroport Moulay Ali Cherif d'Errachidia (ERH), environ 120 km; vols à vérifier.",
+      "road": "Longs trajets depuis Fès/Marrakech; planifier étapes, eau, carburant et horaires."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 500,
+      "midrange": 1300,
+      "premium": 3500
+    },
+    "best_seasons": [
+      "octobre à avril"
+    ],
+    "recommended_duration_days": 2
+  },
+  {
+    "id": "ouarzazate-ait-ben-haddou",
+    "name": "Ouarzazate et Aït Ben Haddou",
+    "region": "Drâa-Tafilalet",
+    "coordinates": {
+      "lat": 30.9335,
+      "lng": -6.937
+    },
+    "category": "desert_oasis",
+    "cultural_historical_heritage": [
+      "Ksar d'Aït Ben Haddou inscrit au patrimoine mondial de l'UNESCO",
+      "Kasbahs et architecture en terre",
+      "Patrimoine cinématographique de Ouarzazate"
+    ],
+    "natural_heritage": [
+      "Vallée de l'Ounila",
+      "Plateaux arides et contreforts de l'Atlas"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Mosquées dans les localités; anticiper les visites de ksar.",
+      "food": "Cuisine locale et options halal; confirmer auprès des établissements.",
+      "lodging": "Maisons d'hôtes en terre et hôtels; vérifier accès, chaleur et services famille."
+    },
+    "spiritual_contemplative": [
+      "Paysage de terre et d'oasis propice à la contemplation",
+      "Visiter les villages avec respect et rémunérer les services locaux"
+    ],
+    "connectivity": {
+      "oncf": "Pas de train; autocars ou route.",
+      "airport": "Aéroport Ouarzazate (OZZ), desserte limitée à vérifier.",
+      "road": "Route N9 via le col du Tizi n'Tichka depuis Marrakech; état et météo à vérifier."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 400,
+      "midrange": 1000,
+      "premium": 2600
+    },
+    "best_seasons": [
+      "printemps",
+      "automne",
+      "hiver doux"
+    ],
+    "recommended_duration_days": 2
+  },
+  {
+    "id": "dades-todra",
+    "name": "Vallées du Dadès et gorges du Todra",
+    "region": "Drâa-Tafilalet",
+    "coordinates": {
+      "lat": 31.5436,
+      "lng": -5.5908
+    },
+    "category": "nature_mountain",
+    "cultural_historical_heritage": [
+      "Villages et kasbahs des vallées",
+      "Oasis et systèmes d'irrigation traditionnels"
+    ],
+    "natural_heritage": [
+      "Gorges du Dadès",
+      "Gorges du Todra",
+      "Vallée du Dadès et palmeraies"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Mosquées de villages; demander les horaires localement.",
+      "food": "Cuisine de vallée; préciser besoins alimentaires à l'avance.",
+      "lodging": "Gîtes et auberges; confirmer eau, chauffage/climatisation et services famille."
+    },
+    "spiritual_contemplative": [
+      "Marche paisible dans les palmeraies et paysages de gorges",
+      "Respecter les terres cultivées et la vie des villages"
+    ],
+    "connectivity": {
+      "oncf": "Pas de train; route via Ouarzazate, Tinghir ou Errachidia.",
+      "airport": "Aéroport Ouarzazate (OZZ), environ 160 km selon la vallée.",
+      "road": "Longs trajets par routes régionales; vérifier état des routes et éviter conduite nocturne."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 350,
+      "midrange": 850,
+      "premium": 2100
+    },
+    "best_seasons": [
+      "printemps",
+      "automne"
+    ],
+    "recommended_duration_days": 2
+  },
+  {
+    "id": "agadir-anti-atlas",
+    "name": "Agadir et Anti-Atlas",
+    "region": "Souss-Massa",
+    "coordinates": {
+      "lat": 30.4278,
+      "lng": -9.5981
+    },
+    "category": "coastal",
+    "cultural_historical_heritage": [
+      "Kasbah d'Agadir Oufella (état d'accès à vérifier)",
+      "Culture amazighe du Souss",
+      "Souk El Had et artisanat régional"
+    ],
+    "natural_heritage": [
+      "Littoral atlantique d'Agadir",
+      "Parc national de Souss-Massa",
+      "Paysages de l'Anti-Atlas et arganeraies"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Mosquées en ville; services à planifier dans les excursions.",
+      "food": "Large choix de cuisine locale et options halal; confirmer auprès des restaurants.",
+      "lodging": "Hôtels et hébergements familiaux; vérifier politique alcool, plage et équipements."
+    },
+    "spiritual_contemplative": [
+      "Paysages côtiers et de montagne",
+      "Rencontres autour de la culture amazighe avec médiation respectueuse"
+    ],
+    "connectivity": {
+      "oncf": "Pas de gare ONCF à Agadir; autocars et route depuis Marrakech ou Casablanca.",
+      "airport": "Aéroport Agadir-Al Massira (AGA), environ 25 km.",
+      "road": "Autoroutes et routes nationales depuis Marrakech; Anti-Atlas nécessite des temps de route supplémentaires."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 400,
+      "midrange": 1000,
+      "premium": 2700
+    },
+    "best_seasons": [
+      "printemps",
+      "automne",
+      "hiver doux"
+    ],
+    "recommended_duration_days": 2
+  },
+  {
+    "id": "mgoun-geopark",
+    "name": "Géoparc M’Goun — Azilal",
+    "region": "Béni Mellal-Khénifra",
+    "coordinates": {
+      "lat": 31.962,
+      "lng": -6.571
+    },
+    "category": "nature_mountain",
+    "cultural_historical_heritage": [
+      "Patrimoine amazigh du Haut Atlas central, à interpréter avec les communautés et guides locaux",
+      "Gravures rupestres du secteur Aït Bou Oulli–Tizi n’Tighist (accès et médiation à confirmer)",
+      "Maison du Géoparc et musée à Azilal; horaires et accès à confirmer"
+    ],
+    "natural_heritage": [
+      "Territoire géologique et paysager du Géoparc mondial UNESCO du M’Goun",
+      "Empreintes de dinosaures et géosites du secteur Imi-n-Ifri–Aït Bou Oulli",
+      "Badlands, cirques rocheux, sources et reliefs du Haut Atlas central",
+      "Panoramas du Jbel Tafenfent et rocher de Mastfrane"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Prévoir les pauses dans les localités; espaces accessibles et horaires à confirmer avec les guides ou hébergements.",
+      "food": "Cuisine locale disponible selon les étapes; confirmer ingrédients, horaires et options halal auprès de chaque établissement.",
+      "lodging": "Hébergements ruraux et maisons d’hôtes selon le secteur; vérifier disponibilité, équipements, intimité et accès avant départ."
+    },
+    "spiritual_contemplative": [
+      "Observer d’abord les formes du paysage et les explications géologiques documentées, puis proposer un temps facultatif de contemplation ou de gratitude.",
+      "Respecter les lieux de culte, les communautés, les sentiers et les milieux naturels; ne pas prélever de roches ou fossiles."
+    ],
+    "connectivity": {
+      "oncf": "Pas de gare ONCF à Azilal; prévoir un transfert routier.",
+      "airport": "Aéroport de Béni Mellal ou autre porte d’accès selon les vols disponibles; desserte et transferts à confirmer.",
+      "road": "La Maison du Géoparc est à Azilal; les géosites sont dispersés sur un vaste territoire de montagne. Vérifier chaque trajet, l’état des routes et les conditions météo avec un opérateur local."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 400,
+      "midrange": 1000,
+      "premium": 2400
+    },
+    "budget_estimation_note": {
+      "fr": "Estimation provisoire par analogie avec les repères d’une destination de montagne de la base TravelBot; aucun relevé de prix local au Géoparc n’a été fourni. À remplacer par des devis d’hébergements, guides et transferts locaux.",
+      "en": "Provisional estimate using an existing mountain-destination benchmark in the TravelBot database; no local Geopark price survey was supplied. Replace with quotes from local stays, guides, and transport providers.",
+      "ar": "تقدير أولي بالقياس إلى مؤشرات وجهة جبلية أخرى في قاعدة TravelBot؛ لم تُقدَّم دراسة أسعار محلية للجيوبارك. ينبغي استبداله بعروض من الإقامات والمرشدين والنقل المحليين."
+    },
+    "best_seasons": [
+      "printemps",
+      "été",
+      "automne"
+    ],
+    "recommended_duration_days": 3
+  },
+  {
+    "id": "oujda",
+    "name": "Oujda et l’Oriental",
+    "region": "Oriental",
+    "coordinates": {
+      "lat": 34.7833,
+      "lng": -1.9333
+    },
+    "category": "imperial_city",
+    "cultural_historical_heritage": [
+      "Médina historique et patrimoine architectural d’Oujda",
+      "Traditions musicales gharnaties et patrimoine culturel régional",
+      "Porte d’entrée vers les patrimoines de l’Oriental, à découvrir avec des étapes planifiées séparément"
+    ],
+    "natural_heritage": [
+      "Paysages de la plaine des Angad et piémonts des Béni-Snassen à l’échelle régionale",
+      "Oasis de Figuig et sites archéologiques de l’Oriental : excursions longues à organiser et vérifier séparément"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Mosquées de la ville; vérifier les conditions d’accès et respecter les lieux de culte.",
+      "food": "Cuisine marocaine et options halal courantes; confirmer ingrédients et préparation auprès de chaque établissement.",
+      "lodging": "Hôtels et hébergements urbains; confirmer directement les services, l’accessibilité et les politiques de l’établissement."
+    },
+    "spiritual_contemplative": [
+      "Promenade patrimoniale dans la médina selon le rythme des visiteurs",
+      "Découverte des traditions musicales et du paysage régional sans présenter une interprétation spirituelle comme un fait scientifique"
+    ],
+    "connectivity": {
+      "oncf": "Gare d’Oujda sur le réseau ONCF; vérifier les liaisons et horaires actuels.",
+      "airport": "Aéroport Oujda-Angads (OUD); vérifier les vols et transferts actuels.",
+      "road": "Accès routier régional; les distances vers Nador, Saïdia, Tafoughalt ou Figuig nécessitent une planification distincte."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 300,
+      "midrange": 750,
+      "premium": 1900
+    },
+    "budget_estimation_note": {
+      "fr": "Repères provisoires de planification, sans relevé de prix local ni devis d’hébergement ou de transport; vérifier les tarifs à vos dates et selon les étapes retenues.",
+      "en": "Provisional planning ranges without a local price survey or accommodation and transport quotes; check prices for your dates and chosen stops.",
+      "ar": "مؤشرات أولية للتخطيط دون مسح محلي للأسعار أو عروض للإقامة والنقل؛ تحققوا من الأسعار وفق مواعيدكم والمحطات المختارة."
+    },
+    "best_seasons": [
+      "printemps",
+      "automne"
+    ],
+    "recommended_duration_days": 2
+  },
+  {
+    "id": "dakhla-lagoon",
+    "name": "Dakhla et sa lagune",
+    "region": "Dakhla-Oued Ed-Dahab",
+    "coordinates": {
+      "lat": 23.7167,
+      "lng": -15.9333
+    },
+    "category": "coastal",
+    "cultural_historical_heritage": [
+      "Ville portuaire et histoire littorale à documenter avec des sources locales",
+      "Patrimoines et savoirs des communautés locales à aborder avec respect et contextualisation"
+    ],
+    "natural_heritage": [
+      "Lagune de Dakhla et paysages de la péninsule",
+      "Activités nautiques liées au vent et à l’eau, selon météo, niveau, opérateurs qualifiés et conditions de sécurité",
+      "Sites côtiers et dunes à visiter uniquement lorsque l’accès et les conditions locales sont confirmés"
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Repérer et confirmer à l’avance les lieux de prière accessibles sur l’itinéraire.",
+      "food": "Options halal à confirmer auprès des restaurants et hébergements; vérifier ingrédients et préparation.",
+      "lodging": "Les prestations varient selon l’établissement; confirmer intimité, services familiaux, politique alcool et transferts directement."
+    },
+    "spiritual_contemplative": [
+      "Temps calme d’observation du paysage littoral, proposé comme expérience facultative et non comme résultat thérapeutique",
+      "Approche contemplative du vent, de la lumière et de la lagune, dans le respect des habitants et des espaces naturels"
+    ],
+    "connectivity": {
+      "oncf": "Aucune liaison ferroviaire ONCF n’est indiquée pour cette destination; prévoir avion ou long trajet routier et vérifier les options actuelles.",
+      "airport": "Aéroport de Dakhla (VIL); vérifier les vols, transferts et services disponibles aux dates du voyage.",
+      "road": "Les distances sont importantes; vérifier l’état des routes, les étapes et les conditions météo avant tout trajet terrestre."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 500,
+      "midrange": 1300,
+      "premium": 3200
+    },
+    "budget_estimation_note": {
+      "fr": "Repères provisoires de planification, sans relevé de prix local ni devis; le transport jusqu’à Dakhla et les sports nautiques peuvent modifier fortement le budget. Vérifier prix, assurance, sécurité et opérateurs avant réservation.",
+      "en": "Provisional planning ranges without local price survey or quotes; travel to Dakhla and water sports can substantially change the budget. Confirm prices, insurance, safety, and operators before booking.",
+      "ar": "مؤشرات أولية للتخطيط دون مسح محلي للأسعار أو عروض؛ قد يغيّر الوصول إلى الداخلة والرياضات المائية الميزانية كثيراً. تحققوا من الأسعار والتأمين والسلامة والمشغلين قبل الحجز."
+    },
+    "best_seasons": [
+      "printemps",
+      "automne",
+      "hiver doux"
+    ],
+    "recommended_duration_days": 4
+  },
+  {
+    "id": "cascades-ouzoud",
+    "name": "Cascades d’Ouzoud",
+    "region": "Béni Mellal-Khénifra",
+    "coordinates": {
+      "lat": 32.01542,
+      "lng": -6.71931
+    },
+    "category": "natural_heritage",
+    "cultural_historical_heritage": [
+      "Paysages habités du Haut Atlas et villages des environs; interprétation locale à organiser."
+    ],
+    "natural_heritage": [
+      "Cascades d’Ouzoud et vallée de l’oued Tissakht",
+      "Milieu de montagne; état des sentiers, débit et conditions à vérifier sur place."
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Prévoir les pauses dans les localités voisines et confirmer les lieux accessibles.",
+      "food": "Options de restauration à confirmer auprès des établissements; vérifier ingrédients et horaires.",
+      "lodging": "Choix autour du site et dans la province; confirmer équipements, tarifs, accessibilité et disponibilité."
+    },
+    "spiritual_contemplative": [
+      "Observation facultative de l’eau et du relief, sans promesse thérapeutique ni interprétation scientifique des ressentis."
+    ],
+    "connectivity": {
+      "oncf": "Pas de gare ferroviaire au site; organiser une liaison routière.",
+      "airport": "Aéroports de Marrakech ou Béni Mellal selon les liaisons disponibles; vérifier transferts.",
+      "road": "Accès routier à organiser depuis Azilal ou Marrakech; confirmer état des routes, temps de trajet, sentiers et conditions le jour de visite."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 400,
+      "midrange": 1000,
+      "premium": 2500
+    },
+    "budget_estimation_note": {
+      "fr": "Repères provisoires fondés sur une destination nature du Haut Atlas, sans relevé de prix local ni devis; transport, repas et activités varient. À confirmer auprès des prestataires.",
+      "en": "Provisional benchmark based on a High Atlas nature destination, without a local price survey or quotes; transport, meals, and activities vary. Confirm with providers.",
+      "ar": "مؤشر أولي مستند إلى وجهة طبيعية في الأطلس الكبير دون مسح محلي للأسعار أو عروض؛ تختلف تكاليف النقل والطعام والأنشطة. يرجى التأكيد لدى مقدمي الخدمات."
+    },
+    "best_seasons": [
+      "printemps",
+      "automne"
+    ],
+    "recommended_duration_days": 1
+  },
+  {
+    "id": "erg-chegaga",
+    "name": "Erg Chegaga",
+    "region": "Drâa-Tafilalet",
+    "coordinates": {
+      "lat": 29.84922,
+      "lng": -6.20952
+    },
+    "category": "natural_desert",
+    "cultural_historical_heritage": [
+      "Vallée du Drâa, oasis et traditions locales à présenter avec médiation locale."
+    ],
+    "natural_heritage": [
+      "Paysage de dunes sahariennes et environnement désertique fragile; respecter les consignes locales."
+    ],
+    "halal_muslim_friendly": {
+      "prayer": "Confirmer les possibilités de prière et l’organisation avec l’opérateur ou le camp retenu.",
+      "food": "Confirmer les repas, ingrédients, allergies et modalités de préparation avant le départ.",
+      "lodging": "Campement éventuel à confirmer directement; vérifier intimité, équipements, accessibilité et conditions de réservation."
+    },
+    "spiritual_contemplative": [
+      "Temps de silence facultatif, en respectant le milieu désertique et sans promettre d’observation céleste ou d’effet thérapeutique."
+    ],
+    "connectivity": {
+      "oncf": "Pas de liaison ferroviaire jusqu’au site; prévoir transport routier vers M’Hamid.",
+      "airport": "Aéroports régionaux éloignés; vérifier options et transferts actuels.",
+      "road": "La portion finale est une piste désertique éloignée. Organiser le trajet avec opérateur/guide local adapté; confirmer autorisations, météo, véhicule, eau, communications et plan d’urgence. Ne pas conduire seul dans le désert."
+    },
+    "estimated_daily_budget_mad": {
+      "budget": 500,
+      "midrange": 1300,
+      "premium": 3500
+    },
+    "budget_estimation_note": {
+      "fr": "Repères provisoires comparables à une destination désertique, sans enquête tarifaire ni devis. Les transferts 4x4, le camp, les repas et l’accompagnement doivent être chiffrés et confirmés localement.",
+      "en": "Provisional benchmark comparable to a desert destination, with no price survey or quote. 4x4 transfers, camp, meals, and guiding must be priced and confirmed locally.",
+      "ar": "مؤشر أولي مماثل لوجهة صحراوية دون مسح للأسعار أو عرض سعر. يجب تحديد تكلفة النقل بالدفع الرباعي والمخيم والطعام والمرافقة وتأكيدها محلياً."
+    },
+    "best_seasons": [
+      "printemps",
+      "automne",
+      "hiver doux"
+    ],
+    "recommended_duration_days": 2
+  }
+]

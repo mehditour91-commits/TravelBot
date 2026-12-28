@@ -1,0 +1,3 @@
+/planner /planner/ 301
+/api/* https://travelbot-maroc.onrender.com/api/:splat 200
+/health https://travelbot-maroc.onrender.com/health 200

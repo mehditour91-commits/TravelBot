@@ -1,0 +1,184 @@
+/* Siyahat al-Shukr — "Bleu de Fès" design system
+   Cobalt of Fassi pottery on lime-washed white; zellige green for trust; saffron used sparingly.
+   Loaded after the page's own styles, so it overrides them. */
+
+:root{
+  --lime:#F8F9F6;        /* lime-washed wall */
+  --paper:#FFFFFF;
+  --cobalt:#1C3D8F;      /* bleu de Fès */
+  --cobalt-deep:#0E2358;
+  --zellige:#0D6B58;
+  --saffron:#D9961A;
+  --ink:#152032;
+  --muted:#556072;
+  --line:#E2E6EE;
+  --radius:14px;
+  /* legacy variable names used inside page markup */
+  --green:var(--cobalt);
+  --green2:var(--zellige);
+  --gold:#B87708;
+  --sand:var(--lime);
+}
+
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Figtree,Inter,system-ui,sans-serif;color:var(--ink);background:var(--lime);line-height:1.62;font-size:1.0625rem}
+h1,h2,.logo,.card h3,.day h3,.step h3{font-family:Newsreader,'Cormorant Garamond',Georgia,serif}
+h1{font-weight:500;letter-spacing:-.015em}
+h2{font-weight:500;letter-spacing:-.01em;color:var(--cobalt-deep)}
+img{max-width:100%}
+a:focus-visible,.btn:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--saffron);outline-offset:3px;border-radius:6px}
+
+/* ---------- header ---------- */
+header.nav{background:rgba(248,249,246,.92);backdrop-filter:saturate(1.2) blur(10px);-webkit-backdrop-filter:saturate(1.2) blur(10px);border-bottom:1px solid var(--line)}
+header.nav .wrap{height:64px}
+.logo{color:var(--cobalt-deep);font-size:1.4rem;font-weight:600;letter-spacing:-.01em;white-space:nowrap}
+.logo::before{content:"";display:inline-block;width:20px;height:20px;margin-right:10px;vertical-align:-3px;
+  background:conic-gradient(from 22.5deg,var(--cobalt) 0 12.5%,transparent 0 25%,var(--cobalt) 0 37.5%,transparent 0 50%,var(--cobalt) 0 62.5%,transparent 0 75%,var(--cobalt) 0 87.5%,transparent 0);
+  -webkit-mask:radial-gradient(circle,#000 62%,transparent 64%);mask:radial-gradient(circle,#000 62%,transparent 64%);transform:rotate(22.5deg)}
+html[dir=rtl] .logo::before{margin-right:0;margin-left:10px}
+nav a{color:var(--muted);font-weight:500}
+nav a:hover{color:var(--cobalt)}
+.lang a.on{color:var(--cobalt);border-bottom-color:var(--saffron)}
+
+/* ---------- buttons ---------- */
+.btn{border-radius:10px;padding:13px 22px;font-weight:600;letter-spacing:.005em;transition:background .15s,color .15s,border-color .15s}
+.btn.gold{background:var(--saffron);color:#1b1405}
+.btn.gold:hover{background:#c4840f}
+.btn.green{background:var(--cobalt);color:#fff}
+.btn.green:hover{background:var(--cobalt-deep)}
+.btn.line{border:1.5px solid rgba(255,255,255,.85);color:#fff}
+.btn.line:hover{background:rgba(255,255,255,.12)}
+
+/* ---------- home hero ---------- */
+.hero{background-color:var(--cobalt-deep)}
+.hero:before{background:linear-gradient(180deg,rgba(14,35,88,.25) 0%,rgba(14,35,88,.45) 45%,rgba(10,22,52,.88) 100%)}
+.hero .ar{font-size:clamp(1.6rem,3.4vw,2.4rem);color:#F3C766;line-height:1.6}
+.hero h1{font-size:clamp(2.6rem,6.4vw,4.8rem);line-height:1.02;max-width:17ch}
+.hero p.lead{font-size:1.15rem;max-width:56ch;opacity:.96}
+/* zellige edge under every hero: the one decorative signature of the site */
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;
+  background:
+   radial-gradient(circle at 7px 7px,var(--saffron) 2.2px,transparent 2.6px) 0 0/28px 14px,
+   linear-gradient(45deg,transparent 40%,var(--cobalt) 40% 60%,transparent 60%) 0 0/14px 14px,
+   linear-gradient(-45deg,transparent 40%,var(--zellige) 40% 60%,transparent 60%) 0 0/14px 14px,
+   var(--paper);opacity:.95}
+
+/* ---------- sections ---------- */
+section{padding:88px 0}
+h2{font-size:clamp(2rem,3.6vw,2.7rem);margin-bottom:14px}
+.sub{font-size:1.06rem;max-width:62ch}
+
+/* approach: four words, read as a sequence */
+.steps{gap:0;border-top:1px solid var(--line)}
+.step{background:none;border:0;border-radius:0;padding:26px 22px 8px 0;border-right:1px solid var(--line)}
+.step:last-child{border-right:0}
+html[dir=rtl] .step{padding:26px 0 8px 22px;border-right:0;border-left:1px solid var(--line)}
+html[dir=rtl] .step:last-child{border-left:0}
+.step .k{font-size:2.3rem;color:var(--cobalt);line-height:1.3}
+.step h3{font-size:1.35rem;font-weight:500;color:var(--ink);margin:6px 0 6px}
+.step p{font-size:.98rem}
+
+/* featured band */
+#featured a{background:var(--cobalt-deep)!important;border-radius:var(--radius)!important;position:relative;overflow:hidden}
+#featured a:hover{background:#0b1c48!important}
+
+/* ---------- journey filter + cards ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:-14px 0 30px}
+.filters button{font:inherit;font-size:.92rem;font-weight:500;cursor:pointer;border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:8px 14px;border-radius:999px;transition:background .15s,color .15s,border-color .15s}
+.filters button:hover{border-color:var(--cobalt)}
+.filters button[aria-pressed=true]{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+.filters button small{font-size:.85em;opacity:.6;margin-left:7px;font-variant-numeric:tabular-nums}
+html[dir=rtl] .filters button small{margin-left:0;margin-right:7px}
+.cards{gap:34px 26px}
+.card{background:none;border:0;border-radius:0;position:relative;overflow:visible}
+.card img{height:auto;aspect-ratio:4/3;border-radius:var(--radius);display:block;transition:filter .2s}
+.card:hover img{filter:saturate(1.12) brightness(1.04)}
+.card .b{padding:16px 2px 0}
+.card .tag{text-transform:none;letter-spacing:0;font-size:.9rem;font-weight:600;color:var(--zellige)}
+.card h3{font-size:1.6rem;font-weight:500;line-height:1.15;color:var(--cobalt-deep);margin:4px 0 8px}
+.card h3 a::after{content:"";position:absolute;inset:0;border-radius:var(--radius)}
+.card h3 a:focus-visible{outline:none}
+.card:focus-within{outline:3px solid var(--saffron);outline-offset:6px;border-radius:var(--radius)}
+.card p{font-size:.98rem;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card p[style]{display:block;-webkit-line-clamp:unset;margin-top:10px!important}
+.card p[style] a{color:var(--cobalt);font-weight:600;text-decoration:none}
+.card[hidden]{display:none}
+@media(min-width:861px){.cards:not(.filtered) .card:first-child{grid-column:span 2}.cards:not(.filtered) .card:first-child img{aspect-ratio:16/9}.cards:not(.filtered) .card:last-child{grid-column:span 2}.cards:not(.filtered) .card:last-child img{aspect-ratio:16/9}}
+
+/* trust */
+.trust{background:var(--zellige)}
+.t{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18);border-radius:var(--radius)}
+
+/* faq */
+.faq details{border-color:var(--line);border-radius:var(--radius)}
+.faq summary{color:var(--cobalt-deep)}
+
+/* gallery + misc */
+.gal figure{border-color:var(--line);border-radius:var(--radius)}
+.about img{border-radius:var(--radius)}
+.contact{background:var(--paper);border-top:1px solid var(--line)}
+.c{border-color:var(--line);border-radius:var(--radius);transition:border-color .15s}
+.c:hover{border-color:var(--cobalt)}
+.c b{color:var(--cobalt-deep)}
+footer{border-top:1px solid var(--line);background:var(--paper)}
+
+/* ---------- journey pages ---------- */
+.crumb{opacity:.9}
+.hero .tag{color:#F3C766;text-transform:none;letter-spacing:0;font-size:1rem;font-weight:600}
+.lead{font-size:1.18rem;line-height:1.7;max-width:68ch}
+.facts{gap:0;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);overflow:hidden}
+.facts div{background:none;border:0;border-radius:0;border-right:1px solid var(--line);padding:14px 16px}
+.facts div:last-child{border-right:0}
+html[dir=rtl] .facts div{border-right:0;border-left:1px solid var(--line)}
+html[dir=rtl] .facts div:last-child{border-left:0}
+.facts b{text-transform:none;letter-spacing:0;font-size:.85rem;color:var(--zellige)}
+.route{gap:0}
+.route span{background:none;border:0;padding:4px 0;font-weight:600;color:var(--cobalt-deep)}
+.route i{color:var(--saffron);margin:0 8px}
+.sci-map,.gal figure{border-color:var(--line)}
+.shukr{border-color:var(--line);border-left-color:var(--cobalt);border-radius:var(--radius)}
+html[dir=rtl] .shukr{border-right-color:var(--cobalt)}
+.verse{background:var(--lime)}
+.verse .va{color:var(--cobalt-deep)}
+.verse cite{color:var(--zellige)}
+
+/* day by day as a timeline: the days are a sequence */
+.day{background:none;border:0;border-radius:0;padding:0 0 30px 34px;margin:0;position:relative;border-left:2px solid var(--line)}
+.day:last-of-type{border-left-color:transparent}
+.day::before{content:"";position:absolute;left:-9px;top:4px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--cobalt)}
+html[dir=rtl] .day{padding:0 34px 30px 0;border-left:0;border-right:2px solid var(--line)}
+html[dir=rtl] .day:last-of-type{border-right-color:transparent}
+html[dir=rtl] .day::before{left:auto;right:-9px}
+.day .n{text-transform:none;letter-spacing:0;font-size:.92rem;color:var(--zellige)}
+.day h3{font-size:1.65rem;font-weight:500;color:var(--cobalt-deep);line-height:1.2}
+.slot{border-top:1px solid var(--line);grid-template-columns:120px 1fr}
+.slot b{color:var(--ink);font-weight:600}
+.badges span{background:var(--paper);border:1px solid var(--line)}
+
+.cols{gap:0 40px}
+.box{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:20px 0}
+.box h3{font-family:Newsreader,Georgia,serif;font-weight:500;font-size:1.35rem;color:var(--cobalt-deep)}
+.cta{background:var(--cobalt-deep);border-radius:var(--radius);padding:34px}
+.more a{background:var(--paper);border-color:var(--line);border-radius:var(--radius);color:var(--cobalt-deep);transition:border-color .15s}
+.more a:hover{border-color:var(--cobalt)}
+
+/* mobile action bar */
+.mbar{display:none}
+@media(max-width:760px){
+  body{font-size:1rem}
+  section{padding:60px 0}
+  .logo{font-size:1.18rem}
+  .logo::before{width:16px;height:16px;margin-right:8px}
+  .steps{grid-template-columns:1fr 1fr}
+  .step{border-right:0;border-bottom:1px solid var(--line);padding-right:12px}
+  .facts div{border-right:0;border-bottom:1px solid var(--line)}
+  .day{padding-left:26px}
+  html[dir=rtl] .day{padding-right:26px;padding-left:0}
+  .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;gap:8px}
+  .mbar a{flex:1;text-align:center;padding:14px 10px;border-radius:12px;font-weight:600;text-decoration:none;box-shadow:0 8px 24px rgba(14,35,88,.28)}
+  .mbar .p{background:var(--cobalt);color:#fff}
+  .mbar .s{background:var(--paper);color:var(--cobalt-deep);border:1px solid var(--line)}
+  footer{padding-bottom:96px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:760px){nav a{display:none!important}nav a[href$="#journeys"]{display:inline!important;margin:0 4px}}

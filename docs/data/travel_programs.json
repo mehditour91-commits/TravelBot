@@ -1,0 +1,1070 @@
+[
+  {
+    "id": "marrakech-medina",
+    "days": 1,
+    "regions": [
+      "Marrakech-Safi"
+    ],
+    "themes": [
+      "culture",
+      "urban"
+    ],
+    "interests": {
+      "cultural": true,
+      "natural": false,
+      "halal_friendly": false,
+      "spiritual": false
+    },
+    "title": {
+      "fr": "Marrakech, la médina en un jour",
+      "en": "Marrakech Medina in a Day",
+      "ar": "مراكش: يوم في المدينة العتيقة"
+    },
+    "theme": {
+      "fr": "MÉDINA · ARCHITECTURE · SAVOIR-FAIRE",
+      "en": "MEDINA · ARCHITECTURE · CRAFT",
+      "ar": "المدينة العتيقة · العمارة · الحرف"
+    },
+    "duration_label": {
+      "fr": "1 jour · visite urbaine",
+      "en": "1 day · city walk",
+      "ar": "يوم واحد · جولة حضرية"
+    },
+    "summary": {
+      "fr": "Une journée à pied pour lire les portes, les ruelles, les places et les gestes artisanaux de la ville. Les horaires, entrées et lieux visitables se vérifient avant le départ.",
+      "en": "A walking day to discover the city gates, lanes, squares, and craft traditions. Check opening times, entry rules, and visitable sites before setting out.",
+      "ar": "يوم مشي لاكتشاف أبواب المدينة وأزقتها وساحاتها وحرفها. ينبغي التحقق من أوقات الفتح وشروط الدخول والأماكن المتاحة قبل الانطلاق."
+    },
+    "route": {
+      "fr": [
+        "Matin : repères historiques et architecture de la médina.",
+        "Après-midi : souks et savoir-faire, avec pauses choisies selon les ouvertures.",
+        "Fin de journée : point de vue public et retour à pied ou en petit taxi."
+      ],
+      "en": [
+        "Morning: historic bearings and medina architecture.",
+        "Afternoon: souks and crafts, with stops selected according to opening times.",
+        "Late day: a public viewpoint, then return on foot or by petit taxi."
+      ],
+      "ar": [
+        "الصباح: التعرف على تاريخ المدينة وعمارتها.",
+        "بعد الظهر: الأسواق والحرف مع اختيار المحطات وفق مواعيد الفتح.",
+        "نهاية اليوم: نقطة مشاهدة عامة ثم العودة سيراً أو بسيارة أجرة صغيرة."
+      ]
+    },
+    "planner_notes": {
+      "fr": "Programme Marrakech médina : privilégier les visites à pied, regrouper les sites voisins, vérifier horaires et accès; prévoir des pauses et une option de repli en cas de chaleur ou d'affluence.",
+      "en": "Marrakech medina program: prioritize walking, group nearby sites, confirm hours and access, add rest breaks, and keep a heat or crowd alternative.",
+      "ar": "برنامج مدينة مراكش العتيقة: تفضيل المشي وتجميع المواقع المتقاربة والتحقق من المواعيد والولوج، مع فترات راحة وخيار بديل عند الحر أو الازدحام."
+    },
+    "photo": {
+      "src": "https://images.unsplash.com/photo-1702211374779-792e3df71b59?auto=format&fit=crop&fm=jpg&q=82&w=1400",
+      "page": "https://unsplash.com/photos/a-view-of-a-city-from-the-roof-of-a-building-kQvG19PcFGY",
+      "credit": "Piotr Kolawa · Unsplash",
+      "alt": {
+        "fr": "Toits de Marrakech au coucher du soleil",
+        "en": "Marrakech rooftops at sunset",
+        "ar": "أسطح مراكش عند الغروب"
+      }
+    }
+  },
+  {
+    "id": "marrakech-souks-food",
+    "days": 1,
+    "regions": [
+      "Marrakech-Safi"
+    ],
+    "themes": [
+      "culture",
+      "halal",
+      "urban"
+    ],
+    "interests": {
+      "cultural": true,
+      "natural": false,
+      "halal_friendly": true,
+      "spiritual": false
+    },
+    "title": {
+      "fr": "Marrakech, marchés et cuisine vivante",
+      "en": "Marrakech Markets and Foodways",
+      "ar": "مراكش: الأسواق والمطبخ الحي"
+    },
+    "theme": {
+      "fr": "CUISINE · MARCHÉS · TRANSMISSION",
+      "en": "FOOD · MARKETS · LIVING HERITAGE",
+      "ar": "المطبخ · الأسواق · التراث الحي"
+    },
+    "duration_label": {
+      "fr": "1 jour · parcours gourmand",
+      "en": "1 day · food and culture",
+      "ar": "يوم واحد · مسار ثقافي وغذائي"
+    },
+    "summary": {
+      "fr": "Un parcours autour des ingrédients, des marchés et des gestes culinaires. Les repas halal, ingrédients, allergies et pratiques de préparation sont à confirmer directement auprès de chaque établissement.",
+      "en": "A route focused on ingredients, markets, and cooking traditions. Confirm halal meals, ingredients, allergies, and preparation practices with each venue.",
+      "ar": "مسار حول المكونات والأسواق وممارسات الطبخ. يجب تأكيد الوجبات الحلال والمكونات والحساسيات وطرق التحضير مباشرة مع كل جهة."
+    },
+    "route": {
+      "fr": [
+        "Matin : marché et lecture des produits de saison.",
+        "Après-midi : découverte des gestes artisanaux et culinaires selon les lieux ouverts.",
+        "Soir : repas choisi après vérification des ingrédients et besoins alimentaires."
+      ],
+      "en": [
+        "Morning: a market visit and a look at seasonal ingredients.",
+        "Afternoon: craft and cooking traditions, depending on open venues.",
+        "Evening: choose a meal after checking ingredients and dietary needs."
+      ],
+      "ar": [
+        "الصباح: زيارة سوق والتعرف على المنتجات الموسمية.",
+        "بعد الظهر: اكتشاف الحرف وممارسات الطهي في الأماكن المفتوحة.",
+        "المساء: اختيار وجبة بعد التحقق من المكونات والاحتياجات الغذائية."
+      ]
+    },
+    "planner_notes": {
+      "fr": "Parcours marchés et cuisine à Marrakech : ne pas présenter de restaurant ou atelier comme certifié; vérifier ingrédients, allergènes, préparation halal, horaires et consentement avant toute participation ou prise de vue.",
+      "en": "Marrakech markets and food route: do not present a restaurant or workshop as certified; confirm ingredients, allergens, halal preparation, hours, consent, and photography rules.",
+      "ar": "مسار أسواق ومطبخ مراكش: عدم وصف أي مطعم أو ورشة بأنها معتمدة؛ التحقق من المكونات والحساسيات والتحضير الحلال والمواعيد والموافقة على المشاركة أو التصوير."
+    },
+    "photo": {
+      "src": "https://images.unsplash.com/photo-1748214032552-91b090cd3d80?auto=format&fit=crop&fm=jpg&q=82&w=1400",
+      "page": "https://unsplash.com/photos/buildings-rise-towards-the-sky-in-a-sunlit-alley-w1enP6Kjzas",
+      "credit": "Micah Lindley · Unsplash",
+      "alt": {
+        "fr": "Ruelle ensoleillée d'une médina marocaine",
+        "en": "A sunlit Moroccan medina lane",
+        "ar": "زقاق مشمس في مدينة مغربية عتيقة"
+      }
+    }
+  },
+  {
+    "id": "ourika-valley",
+    "days": 1,
+    "regions": [
+      "Marrakech-Safi"
+    ],
+    "themes": [
+      "nature",
+      "culture",
+      "mountain"
+    ],
+    "interests": {
+      "cultural": true,
+      "natural": true,
+      "halal_friendly": false,
+      "spiritual": true
+    },
+    "title": {
+      "fr": "Ourika, vallée et contreforts de l'Atlas",
+      "en": "Ourika Valley and Atlas Foothills",
+      "ar": "أوريكا: الوادي وسفوح الأطلس"
+    },
+    "theme": {
+      "fr": "VALLÉE · EAU · CULTURES LOCALES",
+      "en": "VALLEY · WATER · LOCAL CULTURES",
+      "ar": "الوادي · الماء · الثقافات المحلية"
+    },
+    "duration_label": {
+      "fr": "1 jour · départ de Marrakech",
+      "en": "1 day · from Marrakech",
+      "ar": "يوم واحد · انطلاقاً من مراكش"
+    },
+    "summary": {
+      "fr": "Une excursion de vallée avec des arrêts modulés selon le temps de route, le débit de l'oued et l'état des sentiers. Les cascades de Setti Fatma demandent de vérifier l'accès et les conditions du jour.",
+      "en": "A valley outing with stops adjusted to driving time, river flow, and trail conditions. Check same-day access and conditions before visiting the Setti Fatma waterfalls.",
+      "ar": "رحلة في الوادي مع محطات تتغير وفق وقت الطريق وتدفق الوادي وحالة المسارات. ينبغي التحقق في اليوم نفسه من الولوج إلى شلالات ستي فاطمة وظروفها."
+    },
+    "route": {
+      "fr": [
+        "Matin : route panoramique et observation des paysages de vallée.",
+        "Midi : pause dans une localité en vérifiant les options de repas.",
+        "Après-midi : marche courte ou cascade si l'accès et les conditions sont confirmés."
+      ],
+      "en": [
+        "Morning: scenic drive and observation of the valley landscape.",
+        "Midday: pause in a settlement after checking meal options.",
+        "Afternoon: short walk or waterfall visit if access and conditions are confirmed."
+      ],
+      "ar": [
+        "الصباح: طريق بانورامي وملاحظة مشاهد الوادي.",
+        "منتصف اليوم: استراحة في إحدى القرى بعد التحقق من خيارات الطعام.",
+        "بعد الظهر: مشي قصير أو زيارة الشلال إذا تأكد الولوج والظروف."
+      ]
+    },
+    "planner_notes": {
+      "fr": "Ourika depuis Marrakech : prévoir des pauses, confirmer circulation et météo; ne pas imposer l'ascension des cascades. Vérifier sentiers, débit, guide éventuel et retour avant de partir.",
+      "en": "Ourika from Marrakech: allow for breaks, confirm traffic and weather, and do not make a waterfall climb mandatory. Check trails, river flow, any guide arrangements, and return transport.",
+      "ar": "أوريكا من مراكش: تخصيص فترات راحة والتحقق من حركة السير والطقس وعدم جعل صعود الشلالات إلزامياً. التحقق من المسارات وتدفق الماء والمرشد والنقل للعودة."
+    },
+    "photo": {
+      "src": "https://images.unsplash.com/photo-1685899751075-a0026625a298?auto=format&fit=crop&fm=jpg&q=82&w=1400",
+      "page": "https://unsplash.com/photos/a-mountain-covered-in-clouds-with-a-town-in-the-distance-RRSP9JIv1OY",
+      "credit": "Ray Mallick · Unsplash",
+      "alt": {
+        "fr": "Village du Haut Atlas sous les nuages",
+        "en": "A High Atlas village beneath clouds",
+        "ar": "قرية في الأطلس الكبير تحت السحب"
+      }
+    }
+  },
+  {
+    "id": "imlil-high-atlas",
+    "days": 1,
+    "regions": [
+      "Marrakech-Safi"
+    ],
+    "themes": [
+      "nature",
+      "culture",
+      "mountain",
+      "spiritual"
+    ],
+    "interests": {
+      "cultural": true,
+      "natural": true,
+      "halal_friendly": false,
+      "spiritual": true
+    },
+    "title": {
+      "fr": "Imlil, marcher au rythme de la montagne",
+      "en": "Imlil at a Mountain Pace",
+      "ar": "إمليل: إيقاع الجبل والمشي"
+    },
+    "theme": {
+      "fr": "HAUT ATLAS · MARCHE · VILLAGES",
+      "en": "HIGH ATLAS · WALKING · VILLAGES",
+      "ar": "الأطلس الكبير · المشي · القرى"
+    },
+    "duration_label": {
+      "fr": "1 jour · marche douce à modérée",
+      "en": "1 day · gentle to moderate walk",
+      "ar": "يوم واحد · مشي خفيف إلى متوسط"
+    },
+    "summary": {
+      "fr": "Une journée de découverte des paysages et villages d'Imlil, sans sommet imposé. Choisir une marche adaptée au groupe et vérifier l'accompagnement, la météo et l'état des sentiers.",
+      "en": "A day to explore Imlil's landscapes and villages, with no summit attempt built in. Choose a walk suited to the group and check guiding, weather, and trail conditions.",
+      "ar": "يوم لاكتشاف مناظر وقرى إمليل دون فرض صعود قمة. اختيار مشي مناسب للمجموعة والتحقق من المرشد والطقس وحالة المسارات."
+    },
+    "route": {
+      "fr": [
+        "Matin : trajet vers Imlil et repérage du terrain.",
+        "Après-midi : marche en vallée avec pauses et demi-tour adapté au groupe.",
+        "Fin de journée : retour par la route; randonnée d'altitude exclue sans préparation."
+      ],
+      "en": [
+        "Morning: drive to Imlil and assess conditions on arrival.",
+        "Afternoon: valley walk with breaks and a turnaround point suited to the group.",
+        "Late day: return by road; high-altitude trekking is excluded without preparation."
+      ],
+      "ar": [
+        "الصباح: التوجه إلى إمليل وتقييم الظروف عند الوصول.",
+        "بعد الظهر: مشي في الوادي مع استراحات ونقطة عودة تناسب المجموعة.",
+        "نهاية اليوم: العودة براً؛ لا يشمل المسار مشياً مرتفعاً دون استعداد."
+      ]
+    },
+    "planner_notes": {
+      "fr": "Imlil à la journée : privilégier une marche courte de vallée; adapter distance et dénivelé aux capacités. Confirmer guide local, météo, état des chemins et transport avant départ.",
+      "en": "Imlil day trip: favor a short valley walk and adapt distance and elevation to the group. Confirm a local guide, weather, trail conditions, and transport before departure.",
+      "ar": "رحلة إمليل ليوم واحد: تفضيل مشي قصير في الوادي وتكييف المسافة والارتفاع مع قدرة المجموعة. تأكيد المرشد المحلي والطقس والمسارات والنقل قبل الانطلاق."
+    },
+    "photo": {
+      "src": "https://images.unsplash.com/photo-1685899751075-a0026625a298?auto=format&fit=crop&fm=jpg&q=82&w=1400",
+      "page": "https://unsplash.com/photos/a-mountain-covered-in-clouds-with-a-town-in-the-distance-RRSP9JIv1OY",
+      "credit": "Ray Mallick · Unsplash",
+      "alt": {
+        "fr": "Habitat de montagne dans le Haut Atlas",
+        "en": "Mountain settlement in the High Atlas",
+        "ar": "تجمع سكني جبلي في الأطلس الكبير"
+      }
+    }
+  },
+  {
+    "id": "ouzoud-azilal",
+    "days": 3,
+    "regions": [
+      "Béni Mellal-Khénifra"
+    ],
+    "themes": [
+      "nature",
+      "culture",
+      "mountain"
+    ],
+    "interests": {
+      "cultural": true,
+      "natural": true,
+      "halal_friendly": false,
+      "spiritual": true
+    },
+    "title": {
+      "fr": "Azilal et Ouzoud, trois jours au grand air",
+      "en": "Azilal and Ouzoud, Three Days Outdoors",
+      "ar": "أزيلال وأوزود: ثلاثة أيام في الطبيعة"
+    },
+    "theme": {
+      "fr": "CASCADES · HAUT ATLAS · VALLÉE",
+      "en": "WATERFALLS · HIGH ATLAS · VALLEY",
+      "ar": "الشلالات · الأطلس الكبير · الوادي"
+    },
+    "duration_label": {
+      "fr": "3 jours · région d'Azilal",
+      "en": "3 days · Azilal region",
+      "ar": "3 أيام · إقليم أزيلال"
+    },
+    "summary": {
+      "fr": "Un séjour centré sur les cascades d'Ouzoud, avec une journée souple pour les paysages d'Azilal ou Bin El Ouidane. Les randonnées et déplacements se confirment selon météo, accès et capacités du groupe.",
+      "en": "A stay centered on Ouzoud Falls, with a flexible day for Azilal landscapes or Bin El Ouidane. Walks and transfers depend on weather, access, and group ability.",
+      "ar": "إقامة تتمحور حول شلالات أوزود مع يوم مرن لمناظر أزيلال أو بين الويدان. تتوقف المشاوير والتنقلات على الطقس والولوج وقدرات المجموعة."
+    },
+    "route": {
+      "fr": [
+        "Jour 1 : arrivée dans la région d'Azilal et installation à confirmer.",
+        "Jour 2 : points de vue et marche autour des cascades d'Ouzoud; rester sur les cheminements autorisés.",
+        "Jour 3 : option Bin El Ouidane ou retour, selon les routes et le temps disponible."
+      ],
+      "en": [
+        "Day 1: arrive in the Azilal area and confirm accommodation.",
+        "Day 2: viewpoints and a walk around Ouzoud Falls; stay on permitted paths.",
+        "Day 3: optional Bin El Ouidane visit or return, depending on roads and time."
+      ],
+      "ar": [
+        "اليوم 1: الوصول إلى منطقة أزيلال وتأكيد الإقامة.",
+        "اليوم 2: نقاط مشاهدة ومشي حول شلالات أوزود مع الالتزام بالمسارات المسموح بها.",
+        "اليوم 3: خيار زيارة بين الويدان أو العودة وفق الطرق والوقت المتاح."
+      ]
+    },
+    "planner_notes": {
+      "fr": "Azilal-Ouzoud trois jours : la cascade se situe dans la région Béni Mellal-Khénifra. Le temps de route depuis Marrakech est important; envisager une nuit sur place. Vérifier accès, météo, sentiers et conditions locales.",
+      "en": "Azilal–Ouzoud, three days: the falls are in Béni Mellal-Khénifra. The road trip from Marrakech is substantial; consider an overnight stay nearby. Check access, weather, trails, and local conditions.",
+      "ar": "أزيلال وأوزود لثلاثة أيام: تقع الشلالات بجهة بني ملال خنيفرة. الطريق من مراكش طويل؛ يُستحسن النظر في المبيت قرب الموقع. تحققوا من الولوج والطقس والمسارات والظروف المحلية."
+    },
+    "photo": {
+      "src": "https://images.unsplash.com/photo-1564437405456-84347cdd6288?auto=format&fit=crop&fm=jpg&q=82&w=1400",
+      "page": "https://unsplash.com/photos/landscape-photo-of-waterfalls-svdabxVg7-4",
+      "credit": "Sergio Teixeira · Unsplash",
+      "alt": {
+        "fr": "Chutes d'eau d'Ouzoud",
+        "en": "Ouzoud Waterfalls",
+        "ar": "شلالات أوزود"
+      }
+    }
+  },
+  {
+    "id": "essaouira-coast",
+    "days": 2,
+    "regions": [
+      "Marrakech-Safi"
+    ],
+    "themes": [
+      "culture",
+      "nature",
+      "coast"
+    ],
+    "interests": {
+      "cultural": true,
+      "natural": true,
+      "halal_friendly": false,
+      "spiritual": false
+    },
+    "title": {
+      "fr": "Essaouira, médina et Atlantique",
+      "en": "Essaouira, Medina and Atlantic",
+      "ar": "الصويرة: المدينة العتيقة والمحيط الأطلسي"
+    },
+    "theme": {
+      "fr": "PORT · REMPARTS · LITTORAL",
+      "en": "HARBOR · RAMPARTS · COAST",
+      "ar": "الميناء · الأسوار · الساحل"
+    },
+    "duration_label": {
+      "fr": "2 jours · rythme côtier",
+      "en": "2 days · coastal pace",
+      "ar": "يومان · إيقاع ساحلي"
+    },
+    "summary": {
+      "fr": "Un séjour de deux jours pour profiter de la médina, du port et des remparts sans condenser toutes les visites en une excursion routière. Les activités en bord de mer restent soumises aux conditions locales.",
+      "en": "A two-day stay for the medina, harbor, and ramparts without compressing everything into a long road excursion. Coastal activities depend on local conditions.",
+      "ar": "إقامة ليومين لاكتشاف المدينة العتيقة والميناء والأسوار دون ضغط الزيارات في رحلة طريق طويلة. تخضع الأنشطة الساحلية للظروف المحلية."
+    },
+    "route": {
+      "fr": [
+        "Jour 1 : médina, port et remparts, selon les horaires d'ouverture.",
+        "Jour 2 : promenade littorale et temps libre; vérifier vent, marées et services avant une activité nautique."
+      ],
+      "en": [
+        "Day 1: medina, harbor, and ramparts, subject to opening times.",
+        "Day 2: coastal walk and free time; check wind, tides, and providers before any water activity."
+      ],
+      "ar": [
+        "اليوم 1: المدينة العتيقة والميناء والأسوار وفق مواعيد الفتح.",
+        "اليوم 2: نزهة ساحلية ووقت حر؛ التحقق من الرياح والمد والجزر ومقدمي الخدمة قبل أي نشاط مائي."
+      ]
+    },
+    "planner_notes": {
+      "fr": "Essaouira en deux jours : vérifier liaisons et temps de route depuis Marrakech; réserver les visites selon horaires réels. Activités nautiques facultatives, météo et opérateurs à confirmer.",
+      "en": "Essaouira in two days: check transport and road time from Marrakech and plan visits around current opening hours. Water activities are optional; confirm weather and providers.",
+      "ar": "الصويرة ليومين: التحقق من النقل ومدة الطريق من مراكش وتنظيم الزيارات وفق مواعيد الفتح الحالية. الأنشطة المائية اختيارية ويجب تأكيد الطقس ومقدمي الخدمة."
+    },
+    "photo": {
+      "src": "https://images.unsplash.com/photo-1781316751746-6f2b8338bfba?auto=format&fit=crop&fm=jpg&q=82&w=1400",
+      "page": "https://unsplash.com/photos/ancient-stone-fortress-and-bridge-over-water-with-flying-bird-w0XHfr1E7yk",
+      "credit": "Baptiste Riethmann · Unsplash",
+      "alt": {
+        "fr": "Remparts de la Sqala du port à Essaouira",
+        "en": "Essaouira's Sqala harbor ramparts",
+        "ar": "أسوار صقالة الميناء في الصويرة"
+      }
+    }
+  },
+  {
+    "id": "fes-meknes-volubilis",
+    "days": 3,
+    "regions": [
+      "Fès-Meknès"
+    ],
+    "themes": [
+      "culture",
+      "heritage",
+      "spiritual"
+    ],
+    "interests": {
+      "cultural": true,
+      "natural": true,
+      "halal_friendly": false,
+      "spiritual": true
+    },
+    "title": {
+      "fr": "Fès, Meknès et Volubilis",
+      "en": "Fez, Meknes and Volubilis",
+      "ar": "فاس ومكناس ووليلي"
+    },
+    "theme": {
+      "fr": "VILLES IMPÉRIALES · ARCHÉOLOGIE · MÉMOIRE",
+      "en": "IMPERIAL CITIES · ARCHAEOLOGY · MEMORY",
+      "ar": "مدن عريقة · آثار · ذاكرة"
+    },
+    "duration_label": {
+      "fr": "3 jours · patrimoine et territoire",
+      "en": "3 days · heritage and place",
+      "ar": "3 أيام · التراث والمجال"
+    },
+    "summary": {
+      "fr": "Un circuit régional qui relie les patrimoines urbains de Fès et Meknès aux vestiges de Volubilis. Garder du temps pour les trajets et confirmer l'accès à chaque site.",
+      "en": "A regional route linking Fez and Meknes urban heritage with the remains at Volubilis. Allow time for transfers and confirm site access.",
+      "ar": "مسار جهوي يربط التراث الحضري لفاس ومكناس بآثار وليلي. تخصيص وقت للتنقل والتحقق من الولوج إلى كل موقع."
+    },
+    "route": {
+      "fr": [
+        "Jour 1 : Fès, médina et architecture, à un rythme adapté.",
+        "Jour 2 : Meknès, ensemble historique et espaces publics.",
+        "Jour 3 : Volubilis et paysage agricole; Moulay Idriss selon les règles locales d'accès."
+      ],
+      "en": [
+        "Day 1: Fez medina and architecture at a comfortable pace.",
+        "Day 2: Meknes historic ensemble and public spaces.",
+        "Day 3: Volubilis and its agricultural setting; Moulay Idriss subject to local access rules."
+      ],
+      "ar": [
+        "اليوم 1: مدينة فاس العتيقة وعمارتها بإيقاع مريح.",
+        "اليوم 2: المجموعة التاريخية والفضاءات العامة في مكناس.",
+        "اليوم 3: وليلي ومشهدها الزراعي؛ مولاي إدريس وفق قواعد الولوج المحلية."
+      ]
+    },
+    "planner_notes": {
+      "fr": "Circuit Fès–Meknès–Volubilis : regrouper les visites par proximité, vérifier transports, jours de fermeture et règles d'accès au sanctuaire de Moulay Idriss; préserver du temps libre.",
+      "en": "Fez–Meknes–Volubilis route: group visits geographically, confirm transport, closure days, and access rules at Moulay Idriss sanctuary, and leave free time.",
+      "ar": "مسار فاس–مكناس–وليلي: تجميع الزيارات حسب القرب والتحقق من النقل وأيام الإغلاق وقواعد دخول ضريح مولاي إدريس، مع ترك وقت حر."
+    },
+    "photo": {
+      "src": "https://images.unsplash.com/photo-1753199553718-651c916486ee?auto=format&fit=crop&fm=jpg&q=82&w=1400",
+      "page": "https://unsplash.com/photos/ancient-ruins-stand-under-a-blue-sky-eTwTtxdENag",
+      "credit": "Clara Brassard · Unsplash",
+      "alt": {
+        "fr": "Vestiges romains de Volubilis sous le ciel bleu",
+        "en": "Volubilis Roman remains under a blue sky",
+        "ar": "آثار وليلي الرومانية تحت سماء زرقاء"
+      }
+    }
+  },
+  {
+    "id": "ifrane-azrou-cedars",
+    "days": 2,
+    "regions": [
+      "Fès-Meknès"
+    ],
+    "themes": [
+      "nature",
+      "culture",
+      "mountain"
+    ],
+    "interests": {
+      "cultural": true,
+      "natural": true,
+      "halal_friendly": false,
+      "spiritual": true
+    },
+    "title": {
+      "fr": "Ifrane et Azrou, forêts du Moyen Atlas",
+      "en": "Ifrane and Azrou, Middle Atlas Forests",
+      "ar": "إفران وأزرو: غابات الأطلس المتوسط"
+    },
+    "theme": {
+      "fr": "CÈDRES · FORÊT · VILLES DE MONTAGNE",
+      "en": "CEDARS · FOREST · MOUNTAIN TOWNS",
+      "ar": "الأرز · الغابة · مدن الجبل"
+    },
+    "duration_label": {
+      "fr": "2 jours · Moyen Atlas",
+      "en": "2 days · Middle Atlas",
+      "ar": "يومان · الأطلس المتوسط"
+    },
+    "summary": {
+      "fr": "Une parenthèse entre les paysages urbains d'Ifrane et les cédraies d'Azrou. L'observation de la faune reste une possibilité, jamais une garantie; respecter les règles de la forêt et garder ses distances avec les animaux.",
+      "en": "A short break between Ifrane's townscape and the cedar groves near Azrou. Wildlife sightings are never guaranteed; follow forest rules and keep distance from animals.",
+      "ar": "استراحة بين المشهد الحضري لإفران وغابات الأرز قرب أزرو. لا توجد ضمانات لمشاهدة الحيوانات؛ احترام قواعد الغابة والابتعاد عن الحيوانات."
+    },
+    "route": {
+      "fr": [
+        "Jour 1 : Ifrane et repères du paysage du Moyen Atlas.",
+        "Jour 2 : forêt de cèdres près d'Azrou, promenade balisée et retour selon les routes."
+      ],
+      "en": [
+        "Day 1: Ifrane and an introduction to the Middle Atlas landscape.",
+        "Day 2: cedar forest near Azrou, a marked walk, and return according to road conditions."
+      ],
+      "ar": [
+        "اليوم 1: إفران ومدخل للتعرف على مشهد الأطلس المتوسط.",
+        "اليوم 2: غابة الأرز قرب أزرو ونزهة على مسار محدد والعودة وفق ظروف الطريق."
+      ]
+    },
+    "planner_notes": {
+      "fr": "Ifrane–Azrou : vérifier l'état des pistes et règles d'accès forestier, éviter de nourrir ou approcher la faune et privilégier les sentiers balisés.",
+      "en": "Ifrane–Azrou: check forest access rules and track conditions, do not feed or approach wildlife, and use marked trails.",
+      "ar": "إفران–أزرو: التحقق من قواعد دخول الغابة وحالة المسارات، وعدم إطعام الحيوانات أو الاقتراب منها، وتفضيل المسارات المحددة."
+    },
+    "photo": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cedar_forest_in_Michlifen%2C_Ifrane_province%2C_Middle_Atlas%2C_Morocco.jpg?width=1400",
+      "page": "https://commons.wikimedia.org/wiki/File:Cedar_forest_in_Michlifen,_Ifrane_province,_Middle_Atlas,_Morocco.jpg",
+      "credit": "Der-Herr-Simo-95 · Wikimedia Commons",
+      "alt": {
+        "fr": "Cédraie près de Michlifen, province d'Ifrane",
+        "en": "Cedar forest near Michlifen, Ifrane Province",
+        "ar": "غابة أرز قرب ميشليفن بإقليم إفران"
+      }
+    }
+  },
+  {
+    "id": "rabat-sale-heritage",
+    "days": 2,
+    "regions": [
+      "Rabat-Salé-Kénitra"
+    ],
+    "themes": [
+      "culture",
+      "heritage",
+      "urban",
+      "coast"
+    ],
+    "interests": {
+      "cultural": true,
+      "natural": false,
+      "halal_friendly": false,
+      "spiritual": false
+    },
+    "title": {
+      "fr": "Rabat et Salé, deux rives d'histoire",
+      "en": "Rabat and Salé, History on Two Banks",
+      "ar": "الرباط وسلا: تاريخ على ضفتي النهر"
+    },
+    "theme": {
+      "fr": "BOU REGREG · MÉDINAS · PATRIMOINE",
+      "en": "BOU REGREG · MEDINAS · HERITAGE",
+      "ar": "أبي رقراق · مدن عتيقة · تراث"
+    },
+    "duration_label": {
+      "fr": "2 jours · liaison urbaine",
+      "en": "2 days · urban connection",
+      "ar": "يومان · ربط حضري"
+    },
+    "summary": {
+      "fr": "Un séjour urbain qui met en regard les médinas, les portes monumentales et le paysage du Bou Regreg. Les traversées et les horaires de visite sont à vérifier.",
+      "en": "An urban stay connecting medinas, monumental gates, and the Bou Regreg landscape. Check crossings and visit hours.",
+      "ar": "إقامة حضرية تقارن بين المدن العتيقة والأبواب التاريخية ومشهد أبي رقراق. التحقق من العبور ومواعيد الزيارة."
+    },
+    "route": {
+      "fr": [
+        "Jour 1 : Rabat, Oudayas et sites historiques selon leurs ouvertures.",
+        "Jour 2 : Salé, médina et rives du Bou Regreg; traversée à confirmer."
+      ],
+      "en": [
+        "Day 1: Rabat, the Oudayas, and historic sites according to opening hours.",
+        "Day 2: Salé medina and Bou Regreg riverfront; confirm the crossing."
+      ],
+      "ar": [
+        "اليوم 1: الرباط وقصبة الأوداية والمواقع التاريخية وفق مواعيد الفتح.",
+        "اليوم 2: مدينة سلا العتيقة وضفاف أبي رقراق؛ تأكيد وسيلة العبور."
+      ]
+    },
+    "planner_notes": {
+      "fr": "Rabat–Salé : articuler les visites avec les horaires réels et les traversées disponibles; adapter les pauses et l'accessibilité aux besoins du groupe.",
+      "en": "Rabat–Salé: coordinate visits with current opening hours and crossings; adapt breaks and accessibility to the group.",
+      "ar": "الرباط–سلا: تنسيق الزيارات مع مواعيد الفتح ووسائل العبور المتاحة حالياً؛ تكييف الاستراحات وسهولة الولوج مع احتياجات المجموعة."
+    },
+    "photo": {
+      "src": "https://images.unsplash.com/photo-1793984031822-c1a2383a6ff5?auto=format&fit=crop&fm=jpg&q=82&w=1400",
+      "page": "https://unsplash.com/photos/kasbah-of-the-udayas-in-rabat-K7bKpiKHQDI",
+      "credit": "Wesaf Tariq · Unsplash",
+      "alt": {
+        "fr": "Kasbah des Oudayas au bord du Bou Regreg",
+        "en": "Kasbah of the Oudayas by the Bou Regreg",
+        "ar": "قصبة الأوداية على ضفة أبي رقراق"
+      }
+    }
+  },
+  {
+    "id": "lixus-loukkos",
+    "days": 2,
+    "regions": [
+      "Tanger-Tétouan-Al Hoceïma"
+    ],
+    "themes": [
+      "culture",
+      "heritage",
+      "nature"
+    ],
+    "interests": {
+      "cultural": true,
+      "natural": true,
+      "halal_friendly": false,
+      "spiritual": false
+    },
+    "title": {
+      "fr": "Lixus et le Loukkos, vestiges et estuaire",
+      "en": "Lixus and the Loukkos, Ruins and Estuary",
+      "ar": "ليكسوس واللوكوس: آثار ومصب نهري"
+    },
+    "theme": {
+      "fr": "ARCHÉOLOGIE · VALLÉE · LITTORAL",
+      "en": "ARCHAEOLOGY · VALLEY · COAST",
+      "ar": "آثار · وادٍ · ساحل"
+    },
+    "duration_label": {
+      "fr": "2 jours · au départ de Larache",
+      "en": "2 days · based in Larache",
+      "ar": "يومان · انطلاقاً من العرائش"
+    },
+    "summary": {
+      "fr": "Une découverte du site archéologique de Lixus et des paysages du Loukkos, avec une nuit à organiser à Larache. Vérifier accès, horaires et autorisations avant la visite.",
+      "en": "Explore the Lixus archaeological site and Loukkos landscapes, with an overnight stay to arrange in Larache. Confirm access, hours, and permissions before visiting.",
+      "ar": "اكتشاف موقع ليكسوس الأثري ومناظر اللوكوس مع تنظيم مبيت في العرائش. التحقق من الولوج والمواعيد والتراخيص قبل الزيارة."
+    },
+    "route": {
+      "fr": [
+        "Jour 1 : Larache et repères sur le fleuve et l'estuaire.",
+        "Jour 2 : Lixus, visite du site selon les règles et horaires confirmés."
+      ],
+      "en": [
+        "Day 1: Larache and an introduction to the river and estuary.",
+        "Day 2: Lixus, subject to confirmed site rules and opening times."
+      ],
+      "ar": [
+        "اليوم 1: العرائش والتعرف على النهر والمصب.",
+        "اليوم 2: ليكسوس وفق قواعد الموقع ومواعيد الزيارة المؤكدة."
+      ]
+    },
+    "planner_notes": {
+      "fr": "Lixus–Loukkos : vérifier les horaires et conditions de visite auprès des gestionnaires locaux; rester sur les cheminements autorisés et ne toucher ni déplacer aucun vestige.",
+      "en": "Lixus–Loukkos: confirm visit conditions and hours with local site managers; stay on permitted paths and do not touch or move archaeological remains.",
+      "ar": "ليكسوس–اللوكوس: التحقق من شروط ومواعيد الزيارة لدى الجهات المحلية؛ الالتزام بالمسارات المسموح بها وعدم لمس الآثار أو تحريكها."
+    },
+    "photo": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruinas_de_Lixus.jpg?width=1400",
+      "page": "https://commons.wikimedia.org/wiki/File:Ruinas_de_Lixus.jpg",
+      "credit": "Funky Tee · CC BY-SA 2.0",
+      "alt": {
+        "fr": "Vestiges archéologiques de Lixus",
+        "en": "Archaeological remains at Lixus",
+        "ar": "آثار ليكسوس الأثرية"
+      }
+    }
+  },
+  {
+    "id": "moulay-yacoub-wellness",
+    "days": 2,
+    "regions": [
+      "Fès-Meknès"
+    ],
+    "themes": [
+      "wellness",
+      "culture",
+      "halal"
+    ],
+    "interests": {
+      "cultural": true,
+      "natural": true,
+      "halal_friendly": true,
+      "spiritual": false
+    },
+    "title": {
+      "fr": "Fès et Moulay Yacoub, pause thermale",
+      "en": "Fez and Moulay Yacoub, a Thermal Pause",
+      "ar": "فاس ومولاي يعقوب: استراحة حرارية"
+    },
+    "theme": {
+      "fr": "BIEN-ÊTRE · VILLE · TEMPS POUR SOI",
+      "en": "WELLNESS · CITY · PERSONAL TIME",
+      "ar": "استجمام · مدينة · وقت خاص"
+    },
+    "duration_label": {
+      "fr": "2 jours · option thermale à confirmer",
+      "en": "2 days · thermal visit to confirm",
+      "ar": "يومان · زيارة حرارية بعد التأكيد"
+    },
+    "summary": {
+      "fr": "Deux jours entre Fès et Moulay Yacoub, avec une visite thermale facultative uniquement si l'établissement, ses services et ses conditions d'accès sont confirmés. Aucune promesse médicale n'est associée aux eaux.",
+      "en": "Two days between Fez and Moulay Yacoub, with an optional thermal visit only if the facility, services, and access conditions are confirmed. No medical claims are made about the waters.",
+      "ar": "يومان بين فاس ومولاي يعقوب مع زيارة حرارية اختيارية فقط بعد تأكيد المؤسسة والخدمات وشروط الولوج. لا تُنسب إلى المياه أي ادعاءات علاجية."
+    },
+    "route": {
+      "fr": [
+        "Jour 1 : Fès, visite urbaine à un rythme choisi.",
+        "Jour 2 : excursion facultative à Moulay Yacoub et temps de détente, selon l'ouverture et les services confirmés."
+      ],
+      "en": [
+        "Day 1: explore Fez at a pace of your choice.",
+        "Day 2: optional trip to Moulay Yacoub and time to unwind, subject to confirmed opening and services."
+      ],
+      "ar": [
+        "اليوم 1: جولة في فاس بالإيقاع الذي تختارونه.",
+        "اليوم 2: رحلة اختيارية إلى مولاي يعقوب ووقت للراحة وفق الفتح والخدمات المؤكدة."
+      ]
+    },
+    "planner_notes": {
+      "fr": "Fès–Moulay Yacoub : ne pas présenter les eaux comme un traitement médical. Confirmer ouverture, tarifs, règles d'accès, équipements, intimité, hygiène et besoins de santé auprès de l'établissement.",
+      "en": "Fez–Moulay Yacoub: do not describe the waters as medical treatment. Confirm opening, prices, access rules, facilities, privacy, hygiene, and health needs with the provider.",
+      "ar": "فاس–مولاي يعقوب: عدم تقديم المياه كعلاج طبي. التحقق من الفتح والأسعار وقواعد الولوج والتجهيزات والخصوصية والنظافة والاحتياجات الصحية لدى المؤسسة."
+    },
+    "photo": {
+      "src": "https://images.unsplash.com/photo-1748214032552-91b090cd3d80?auto=format&fit=crop&fm=jpg&q=82&w=1400",
+      "page": "https://unsplash.com/photos/buildings-rise-towards-the-sky-in-a-sunlit-alley-w1enP6Kjzas",
+      "credit": "Micah Lindley · Unsplash",
+      "alt": {
+        "fr": "Médina de Fès, point de départ du séjour",
+        "en": "Fez medina, the stay's starting point",
+        "ar": "مدينة فاس العتيقة، نقطة انطلاق الإقامة"
+      }
+    }
+  },
+  {
+    "id": "agadir-anti-atlas",
+    "days": 4,
+    "regions": [
+      "Souss-Massa"
+    ],
+    "themes": [
+      "nature",
+      "culture",
+      "coast",
+      "mountain"
+    ],
+    "interests": {
+      "cultural": true,
+      "natural": true,
+      "halal_friendly": false,
+      "spiritual": true
+    },
+    "title": {
+      "fr": "Agadir et l'Anti-Atlas, du littoral aux reliefs",
+      "en": "Agadir and the Anti-Atlas, Coast to Mountains",
+      "ar": "أكادير والأطلس الصغير: من الساحل إلى الجبال"
+    },
+    "theme": {
+      "fr": "ATLANTIQUE · SOUSS · ANTI-ATLAS",
+      "en": "ATLANTIC · SOUSS · ANTI-ATLAS",
+      "ar": "الأطلسي · سوس · الأطلس الصغير"
+    },
+    "duration_label": {
+      "fr": "4 jours · séjour régional",
+      "en": "4 days · regional stay",
+      "ar": "4 أيام · إقامة جهوية"
+    },
+    "summary": {
+      "fr": "Un itinéraire en plusieurs étapes à partir d'Agadir, alternant ville, côte et arrière-pays du Souss. Les journées de montagne demandent de confirmer les routes, distances et services locaux.",
+      "en": "A multi-stop itinerary based in Agadir that alternates city, coast, and the Souss hinterland. Mountain days require confirmation of roads, distances, and local services.",
+      "ar": "مسار متعدد المحطات انطلاقاً من أكادير يجمع المدينة والساحل وداخل سوس. تتطلب أيام الجبال تأكيد الطرق والمسافات والخدمات المحلية."
+    },
+    "route": {
+      "fr": [
+        "Jour 1 : Agadir, repères urbains et littoral.",
+        "Jour 2 : excursion régionale selon route et météo confirmées.",
+        "Jour 3 : découverte culturelle du Souss avec médiation locale à organiser.",
+        "Jour 4 : journée souple et retour; sites et distances à confirmer."
+      ],
+      "en": [
+        "Day 1: Agadir, urban landmarks, and coast.",
+        "Day 2: regional outing based on confirmed road and weather conditions.",
+        "Day 3: explore Souss culture with local interpretation to arrange.",
+        "Day 4: flexible day and return; confirm sites and distances."
+      ],
+      "ar": [
+        "اليوم 1: أكادير ومعالم المدينة والساحل.",
+        "اليوم 2: رحلة جهوية وفق الطريق والطقس المؤكدين.",
+        "اليوم 3: اكتشاف ثقافة سوس مع تنظيم وساطة محلية.",
+        "اليوم 4: يوم مرن وعودة؛ تأكيد المواقع والمسافات."
+      ]
+    },
+    "planner_notes": {
+      "fr": "Agadir et Anti-Atlas : ne pas condenser des étapes éloignées dans une seule journée. Confirmer les distances, routes, accès aux espaces protégés, guides et horaires; activités facultatives selon météo.",
+      "en": "Agadir and Anti-Atlas: do not compress distant stops into one day. Confirm distances, roads, protected-area access, guides, and hours; optional activities depend on weather.",
+      "ar": "أكادير والأطلس الصغير: عدم جمع المحطات البعيدة في يوم واحد. تأكيد المسافات والطرق والولوج إلى المناطق المحمية والمرشدين والمواعيد؛ الأنشطة الاختيارية مرتبطة بالطقس."
+    },
+    "photo": {
+      "src": "https://images.unsplash.com/photo-1710092538995-4af0c11a3f3c?auto=format&fit=crop&fm=jpg&q=82&w=1400",
+      "page": "https://unsplash.com/photos/a-beach-with-a-mountain-in-the-background-7MzuWztc8kY",
+      "credit": "SnapSaga · Unsplash",
+      "alt": {
+        "fr": "Littoral d'Agadir et relief en arrière-plan",
+        "en": "Agadir coast with mountains beyond",
+        "ar": "ساحل أكادير والجبال في الخلفية"
+      }
+    }
+  },
+  {
+    "id": "merzouga-sahara",
+    "days": 5,
+    "regions": [
+      "Marrakech-Safi",
+      "Drâa-Tafilalet"
+    ],
+    "themes": [
+      "desert",
+      "nature",
+      "culture",
+      "spiritual"
+    ],
+    "interests": {
+      "cultural": true,
+      "natural": true,
+      "halal_friendly": false,
+      "spiritual": true
+    },
+    "title": {
+      "fr": "Marrakech à Merzouga, route du Sahara",
+      "en": "Marrakech to Merzouga, a Sahara Route",
+      "ar": "من مراكش إلى مرزوكة: طريق الصحراء"
+    },
+    "theme": {
+      "fr": "ATLAS · OASIS · ERG CHEBBI",
+      "en": "ATLAS · OASES · ERG CHEBBI",
+      "ar": "الأطلس · الواحات · عرق الشبي"
+    },
+    "duration_label": {
+      "fr": "5 jours · aller vers le Sud-Est",
+      "en": "5 days · one-way to the southeast",
+      "ar": "5 أيام · مسار باتجاه الجنوب الشرقي"
+    },
+    "summary": {
+      "fr": "Un circuit progressif par les reliefs de l'Atlas, les kasbahs et oasis du Sud-Est, jusqu'aux dunes de l'Erg Chebbi. Les distances sont longues; le retour depuis Merzouga doit être organisé séparément.",
+      "en": "A gradual route through Atlas landscapes, southern kasbahs and oases, ending at Erg Chebbi. Distances are long; arrange onward travel from Merzouga separately.",
+      "ar": "مسار تدريجي عبر مناظر الأطلس وقصبات وواحات الجنوب الشرقي وصولاً إلى كثبان عرق الشبي. المسافات طويلة ويجب تنظيم مواصلة السفر من مرزوكة بشكل منفصل."
+    },
+    "route": {
+      "fr": [
+        "Jour 1 : Marrakech–Aït Ben Haddou–Ouarzazate, selon le temps de route.",
+        "Jour 2 : Ouarzazate et paysages du Dadès/Todra; étape à confirmer.",
+        "Jour 3 : route vers Erfoud et Merzouga.",
+        "Jour 4 : temps dans la région de Merzouga, dunes avec accompagnement local si souhaité.",
+        "Jour 5 : fin du circuit à Merzouga; transfert vers Fès ou retour à organiser."
+      ],
+      "en": [
+        "Day 1: Marrakech–Aït Ben Haddou–Ouarzazate, subject to driving time.",
+        "Day 2: Ouarzazate and Dades/Todra landscapes; confirm overnight stop.",
+        "Day 3: drive toward Erfoud and Merzouga.",
+        "Day 4: time around Merzouga; dunes with local support if desired.",
+        "Day 5: finish in Merzouga; arrange onward travel to Fez or return separately."
+      ],
+      "ar": [
+        "اليوم 1: مراكش–آيت بن حدو–ورزازات حسب وقت الطريق.",
+        "اليوم 2: ورزازات ومناظر دادس/تودغى؛ تأكيد محطة المبيت.",
+        "اليوم 3: الطريق نحو أرفود ومرزوكة.",
+        "اليوم 4: وقت في منطقة مرزوكة وزيارة الكثبان مع مرافقة محلية عند الرغبة.",
+        "اليوم 5: نهاية المسار في مرزوكة؛ تنظيم مواصلة السفر إلى فاس أو العودة بشكل منفصل."
+      ]
+    },
+    "planner_notes": {
+      "fr": "Circuit désert via Merzouga : prévoir des étapes courtes, vérifier l'état des routes et la météo, organiser le retour séparément et confirmer campement, repas, transport et règles de sécurité. Activités avec animaux facultatives et à sélectionner selon le bien-être animal.",
+      "en": "Merzouga desert route: plan manageable stages, check roads and weather, arrange onward travel separately, and confirm camp, meals, transport, and safety rules. Animal activities are optional and should meet animal-welfare standards.",
+      "ar": "مسار الصحراء عبر مرزوكة: تخطيط مراحل مناسبة والتحقق من الطرق والطقس وتنظيم مواصلة السفر بشكل منفصل، وتأكيد المخيم والطعام والنقل والسلامة. الأنشطة مع الحيوانات اختيارية ويجب مراعاة رفاهها."
+    },
+    "photo": {
+      "src": "https://images.unsplash.com/photo-1531430550463-9658d67c492d?auto=format&fit=crop&fm=jpg&q=82&w=1400",
+      "page": "https://unsplash.com/photos/desert-during-daytime-cVmOn3LfPtY",
+      "credit": "Mark Kuiper · Unsplash",
+      "alt": {
+        "fr": "Dunes de l'Erg Chebbi à Merzouga",
+        "en": "Erg Chebbi dunes near Merzouga",
+        "ar": "كثبان عرق الشبي قرب مرزوكة"
+      }
+    }
+  },
+  {
+    "id": "chegaga-draa",
+    "days": 5,
+    "regions": [
+      "Marrakech-Safi",
+      "Drâa-Tafilalet"
+    ],
+    "themes": [
+      "desert",
+      "nature",
+      "culture",
+      "spiritual"
+    ],
+    "interests": {
+      "cultural": true,
+      "natural": true,
+      "halal_friendly": false,
+      "spiritual": true
+    },
+    "title": {
+      "fr": "Vallée du Drâa et Erg Chegaga",
+      "en": "Draa Valley and Erg Chegaga",
+      "ar": "وادي درعة وعرق الشكاكة"
+    },
+    "theme": {
+      "fr": "OASIS · PISTE · DUNES SAHARIENNES",
+      "en": "OASIS · TRACK · SAHARA DUNES",
+      "ar": "واحات · مسالك · كثبان صحراوية"
+    },
+    "duration_label": {
+      "fr": "5 jours · accès désert à vérifier",
+      "en": "5 days · desert access to confirm",
+      "ar": "5 أيام · تأكيد الولوج إلى الصحراء"
+    },
+    "summary": {
+      "fr": "Un itinéraire par Ouarzazate, la vallée du Drâa et M'Hamid vers Erg Chegaga. La piste sableuse se rejoint avec une organisation locale adaptée; ne pas prévoir de conduite autonome dans le désert.",
+      "en": "A route via Ouarzazate, the Draa Valley, and M'Hamid toward Erg Chegaga. The sandy track requires suitable local arrangements; do not plan to drive it independently.",
+      "ar": "مسار عبر ورزازات ووادي درعة ومحاميد نحو عرق الشكاكة. يتطلب المسلك الرملي ترتيبات محلية مناسبة؛ لا يُخطط لقيادته بشكل مستقل."
+    },
+    "route": {
+      "fr": [
+        "Jour 1 : Marrakech–Aït Ben Haddou–Ouarzazate.",
+        "Jour 2 : oasis et vallée du Drâa, étape selon les routes.",
+        "Jour 3 : route vers Zagora puis M'Hamid.",
+        "Jour 4 : piste vers Erg Chegaga avec opérateur local et conditions confirmées.",
+        "Jour 5 : retour vers M'Hamid et transfert routier à organiser."
+      ],
+      "en": [
+        "Day 1: Marrakech–Aït Ben Haddou–Ouarzazate.",
+        "Day 2: Draa Valley and oasis landscapes; stop depends on road conditions.",
+        "Day 3: continue to Zagora and M'Hamid.",
+        "Day 4: track to Erg Chegaga with a local operator and confirmed conditions.",
+        "Day 5: return to M'Hamid and arrange onward road transfer."
+      ],
+      "ar": [
+        "اليوم 1: مراكش–آيت بن حدو–ورزازات.",
+        "اليوم 2: واحات ومناظر وادي درعة؛ تحديد المبيت وفق حالة الطريق.",
+        "اليوم 3: مواصلة الطريق إلى زاكورة ومحاميد.",
+        "اليوم 4: مسلك عرق الشكاكة مع مشغل محلي وظروف مؤكدة.",
+        "اليوم 5: العودة إلى محاميد وتنظيم النقل البري."
+      ]
+    },
+    "planner_notes": {
+      "fr": "Drâa–Chegaga : la dernière portion est une piste désertique éloignée. Vérifier autorisations, météo, véhicule adapté, guide/opérateur, eau, communications et plan d'urgence; ne pas promettre d'observation du ciel ou de service disponible.",
+      "en": "Draa–Chegaga: the final section is a remote desert track. Confirm permissions, weather, suitable vehicle, guide/operator, water, communications, and contingency plan; do not promise stargazing or available services.",
+      "ar": "درعة–الشكاكة: الجزء الأخير مسلك صحراوي بعيد. تأكيد التراخيص والطقس والمركبة المناسبة والمرشد/المشغل والماء والاتصالات وخطة الطوارئ؛ عدم ضمان مشاهدة النجوم أو توفر الخدمات."
+    },
+    "photo": {
+      "src": "https://images.unsplash.com/photo-1517254479213-874e9a552c8b?auto=format&fit=crop&fm=jpg&q=82&w=1400",
+      "page": "https://unsplash.com/photos/two-persons-standing-on-desert-FVv0P5O6PC0",
+      "credit": "Fabien Bazanegue · Unsplash",
+      "alt": {
+        "fr": "Dunes d'Erg Chegaga près de M'Hamid",
+        "en": "Erg Chegaga dunes near M'Hamid",
+        "ar": "كثبان عرق الشكاكة قرب محاميد"
+      }
+    }
+  },
+  {
+    "id": "marrakech-fes-sahara",
+    "days": 6,
+    "regions": [
+      "Marrakech-Safi",
+      "Drâa-Tafilalet",
+      "Fès-Meknès"
+    ],
+    "themes": [
+      "desert",
+      "culture",
+      "nature",
+      "heritage"
+    ],
+    "interests": {
+      "cultural": true,
+      "natural": true,
+      "halal_friendly": false,
+      "spiritual": false
+    },
+    "title": {
+      "fr": "De Marrakech à Fès par le Sahara",
+      "en": "Marrakech to Fez via the Sahara",
+      "ar": "من مراكش إلى فاس عبر الصحراء"
+    },
+    "theme": {
+      "fr": "GRAND ITINÉRAIRE · OASIS · VILLES HISTORIQUES",
+      "en": "GRAND ROUTE · OASES · HISTORIC CITIES",
+      "ar": "مسار طويل · واحات · مدن تاريخية"
+    },
+    "duration_label": {
+      "fr": "6 jours · circuit en aller simple",
+      "en": "6 days · one-way route",
+      "ar": "6 أيام · مسار باتجاه واحد"
+    },
+    "summary": {
+      "fr": "Une traversée du Sud-Est vers Fès avec des nuits intermédiaires pour limiter les journées trop chargées. L'arrivée se fait à Fès; transport retour et horaires de liaison à organiser séparément.",
+      "en": "A southeast crossing to Fez with overnight stops to avoid overloading each day. The route ends in Fez; arrange onward connections separately.",
+      "ar": "عبور من الجنوب الشرقي نحو فاس مع مبيتات بينية لتخفيف أيام التنقل. ينتهي المسار في فاس؛ تنظيم النقل اللاحق بشكل منفصل."
+    },
+    "route": {
+      "fr": [
+        "Jour 1 : Marrakech et départ vers Aït Ben Haddou/Ouarzazate.",
+        "Jour 2 : Ouarzazate, oasis et vallées selon les distances retenues.",
+        "Jour 3 : Dadès ou Todra, étape à confirmer.",
+        "Jour 4 : route vers Merzouga et découverte des environs.",
+        "Jour 5 : traversée vers le Moyen Atlas avec pauses planifiées.",
+        "Jour 6 : arrivée à Fès et fin du circuit."
+      ],
+      "en": [
+        "Day 1: Marrakech and travel toward Aït Ben Haddou/Ouarzazate.",
+        "Day 2: Ouarzazate, oasis, and valleys according to chosen distances.",
+        "Day 3: Dades or Todra, subject to confirmed stop.",
+        "Day 4: drive to Merzouga and explore nearby.",
+        "Day 5: cross toward the Middle Atlas with planned breaks.",
+        "Day 6: arrive in Fez and finish the route."
+      ],
+      "ar": [
+        "اليوم 1: مراكش والطريق نحو آيت بن حدو/ورزازات.",
+        "اليوم 2: ورزازات والواحات والوديان وفق المسافات المختارة.",
+        "اليوم 3: دادس أو تودغى مع تأكيد محطة المبيت.",
+        "اليوم 4: الطريق إلى مرزوكة واكتشاف محيطها.",
+        "اليوم 5: العبور نحو الأطلس المتوسط مع استراحات مخططة.",
+        "اليوم 6: الوصول إلى فاس ونهاية المسار."
+      ]
+    },
+    "planner_notes": {
+      "fr": "Marrakech–Fès via Merzouga : circuit à étapes avec longues distances. Confirmer chaque nuitée, transport interurbain, temps de conduite, état des routes et limites de conduite journalière; terminer à Fès sans supposer un retour inclus.",
+      "en": "Marrakech–Fez via Merzouga: a staged route with long distances. Confirm each overnight stop, intercity transport, driving time, road conditions, and daily driving limits; finish in Fez without assuming return is included.",
+      "ar": "مراكش–فاس عبر مرزوكة: مسار بمحطات ومسافات طويلة. تأكيد المبيت والنقل بين المدن ومدة القيادة وحالة الطرق وحدود القيادة اليومية؛ ينتهي في فاس دون افتراض أن العودة مشمولة."
+    },
+    "photo": {
+      "src": "https://images.unsplash.com/photo-1702211374779-792e3df71b59?auto=format&fit=crop&fm=jpg&q=82&w=1400",
+      "page": "https://unsplash.com/photos/a-view-of-a-city-from-the-roof-of-a-building-kQvG19PcFGY",
+      "credit": "Piotr Kolawa · Unsplash",
+      "alt": {
+        "fr": "Coucher de soleil sur Marrakech, départ du circuit",
+        "en": "Sunset over Marrakech, the route's starting point",
+        "ar": "غروب الشمس فوق مراكش، نقطة انطلاق المسار"
+      }
+    }
+  }
+]

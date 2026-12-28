@@ -1,0 +1,63 @@
+{
+  "destinations": {
+    "summary": "Voici trois circuits marocains complémentaires : les villes impériales et Volubilis, l'alliance de Marrakech et du Haut Atlas, puis les paysages du Rif et les villes du détroit. Les distances et temps de route varient selon les conditions et le transport choisi.",
+    "destinations": [
+      {
+        "name": "Fès – Meknès – Volubilis",
+        "region": "Fès-Meknès",
+        "highlights": ["Médina de Fès el-Bali", "Médina et monuments de Meknès", "Site archéologique de Volubilis", "Paysages agricoles du Saïs"],
+        "heritage_tags": ["patrimoine urbain", "histoire", "archéologie", "artisanat vivant"],
+        "halal_notes": "La cuisine marocaine propose largement des plats à base de viande halal ; vérifiez directement les pratiques et disponibilités de chaque établissement.",
+        "spiritual_notes": "À Fès, explorez l'histoire des médersas, des bibliothèques et des lieux de savoir avec respect des règles d'accès et de prière.",
+        "best_season": "Printemps et automne, pour des températures généralement plus modérées."
+      },
+      {
+        "name": "Marrakech – Haut Atlas",
+        "region": "Marrakech-Safi et massif du Haut Atlas (Drâa-Tafilalet / Béni Mellal-Khénifra selon le parcours)",
+        "highlights": ["Médina et place Jemaa el-Fna", "Jardins et artisanat de Marrakech", "Vallées et villages de montagne", "Panoramas de l'Atlas"],
+        "heritage_tags": ["patrimoine urbain", "artisanat", "paysage de montagne", "culture amazighe"],
+        "halal_notes": "Des options de restauration halal sont courantes ; confirmez les ingrédients et les horaires auprès des adresses choisies.",
+        "spiritual_notes": "Prévoyez des temps calmes dans les jardins et espaces naturels. Les mosquées historiques sont des lieux de culte : l'accès des visiteurs peut être restreint.",
+        "best_season": "Printemps et automne ; en montagne, conditions et températures changent rapidement avec l'altitude."
+      },
+      {
+        "name": "Chefchaouen – Tétouan – Tanger",
+        "region": "Tanger-Tétouan-Al Hoceïma et Rif",
+        "highlights": ["Médina bleue de Chefchaouen", "Médina historique de Tétouan", "Cap Spartel et détroit de Gibraltar", "Paysages du Rif"],
+        "heritage_tags": ["patrimoine urbain", "histoire méditerranéenne", "paysage montagnard", "artisanat"],
+        "halal_notes": "La cuisine locale comprend de nombreuses options adaptées ; demandez confirmation pour les ingrédients et les méthodes de préparation.",
+        "spiritual_notes": "Les médinas et les paysages du Rif se prêtent à une découverte contemplative ; respectez les usages locaux et les espaces de culte.",
+        "best_season": "Printemps et début d'automne ; l'hiver peut être pluvieux dans le nord et le Rif."
+      }
+    ],
+    "budget": null,
+    "itinerary": [],
+    "next_steps": ["Indiquez votre durée, votre ville de départ et votre rythme de voyage pour adapter le circuit."]
+  },
+  "budget": {
+    "summary": "Pour un séjour indicatif de 5 jours au Maroc, comptez environ 5 000 MAD par personne sur une base confortable modérée. Cette simulation illustrative varie fortement selon la saison, l'hébergement, les déplacements interurbains et les activités retenues.",
+    "destinations": [],
+    "budget": {
+      "currency": "MAD",
+      "total_estimated_mad": 5000,
+      "daily_average_mad": 1000,
+      "breakdown": {"accommodation": 2250, "transport": 900, "food": 1100, "activities": 750},
+      "assumptions": ["Estimation par personne pour 5 jours et 4 nuits.", "Hébergement de gamme moyenne, repas variés et transports interurbains et locaux partagés.", "Vols, achats personnels et activités privées non compris.", "Ordres de grandeur illustratifs, à vérifier auprès des prestataires pour les dates choisies."]
+    },
+    "itinerary": [],
+    "next_steps": ["Précisez les dates, le nombre de voyageurs et le niveau d'hébergement pour affiner cette estimation."]
+  },
+  "itinerary": {
+    "summary": "Cet itinéraire de cinq jours combine la médina de Marrakech, les paysages du Haut Atlas et des étapes culturelles. Les trajets de montagne dépendent de la météo et de l'état des routes : confirmez les conditions avant le départ.",
+    "destinations": [],
+    "budget": null,
+    "itinerary": [
+      {"day_number": 1, "city_or_area": "Marrakech", "title": "Premiers repères dans la médina", "morning": ["Installation et repérage du quartier"], "afternoon": ["Découverte à pied de la médina et de ses souks"], "evening": ["Jemaa el-Fna et dîner selon vos préférences"], "logistics_note": "Choisissez un hébergement accessible à pied ou proche d'un axe de transport."},
+      {"day_number": 2, "city_or_area": "Marrakech", "title": "Patrimoine et jardins", "morning": ["Visite d'un monument ou musée ouvert le jour choisi"], "afternoon": ["Pause dans un jardin et découverte de l'artisanat"], "evening": ["Temps libre dans la médina"], "logistics_note": "Vérifiez horaires, jours de fermeture et conditions d'accès avant la visite."},
+      {"day_number": 3, "city_or_area": "Marrakech – vallée de l'Ourika", "title": "Route vers les contreforts de l'Atlas", "morning": ["Départ matinal avec chauffeur ou transport réservé"], "afternoon": ["Promenade adaptée au niveau et aux conditions locales"], "evening": ["Retour à Marrakech ou nuitée réservée dans la vallée"], "logistics_note": "La vallée de l'Ourika est une excursion de montagne ; circulation et météo influent sur le temps de trajet."},
+      {"day_number": 4, "city_or_area": "Haut Atlas", "title": "Paysages et rencontre du territoire", "morning": ["Départ pour une vallée ou un village accessible selon la saison"], "afternoon": ["Marche accompagnée et découverte du paysage rural"], "evening": ["Dîner et nuit selon l'option d'hébergement réservée"], "logistics_note": "Confirmez l'état de la route, l'accompagnement et l'hébergement ; adoptez une tenue respectueuse des usages locaux."},
+      {"day_number": 5, "city_or_area": "Haut Atlas – Marrakech", "title": "Retour et fin de séjour", "morning": ["Dernière balade courte si les conditions le permettent"], "afternoon": ["Retour à Marrakech avec marge pour les correspondances"], "evening": ["Départ ou nuit supplémentaire selon l'horaire"], "logistics_note": "Ne planifiez pas une correspondance serrée après un trajet routier de montagne."}
+    ],
+    "next_steps": ["Précisez les dates et votre niveau de marche pour choisir la vallée et les activités adaptées."]
+  }
+}
